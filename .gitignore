@@ -1,0 +1,6 @@
+output/
+*.db
+*.sqlite
+*.csv
+*.tsv
+*.jsonl
