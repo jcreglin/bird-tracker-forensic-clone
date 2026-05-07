@@ -46,18 +46,34 @@ The current app can continue later, but the immediate task is the clean-room Acc
 - `docs/research/forensic-clone-plan-2026-05-08.md`
 - `scripts/inventory_mdb.sh`
 
-## Current known blocker
-Proper MDB extraction tooling is still missing.
+## Extraction completed!
 
-### Attempted
-- checked for `mdb-tables`, `mdb-schema`, `mdb-export` -> not installed
-- elevated `apt-get install mdbtools` was blocked in the Discord session
-- tried `brew install mdbtools`
-- Homebrew began building dependencies from source, then the process was terminated with SIGTERM before completion
+### What was done
+- Installed `mdb-reader` npm package (works without mdbtools!)
+- Extracted full schema from `real-records-copy.mdb`
+- Extracted data from key tables:
+  - FlockMembers: 87 rows
+  - Species: 95 rows
+  - BreedingPairs: 3 rows
+  - BreedingResults: 11 rows
+  - OffspringRecords: 18 rows
+  - Contacts: 15 rows
+  - Invoices: 9 rows
+  - Ailment: 44 rows
 
-### Meaning
-The next session should not assume the tooling is installed.
-First task is still: get `mdbtools` or equivalent working.
+### Output files
+- `output/mdb-schema-extract-2026-05-08.txt` - full schema with columns and types
+- `output/FlockMembers-data.json`
+- `output/Species-data.json`
+- `output/BreedingPairs-data.json`
+- `output/BreedingResults-data.json`
+- `output/OffspringRecords-data.json`
+- `output/Contacts-data.json`
+- `output/Invoices-data.json`
+- `output/Ailment-data.json`
+
+### Pushed
+- commit `604eb52` — `Extract schema and data from real-records-copy.mdb`
 
 ## Recommended next actions
 1. retry installation with a better approach for `mdbtools`
