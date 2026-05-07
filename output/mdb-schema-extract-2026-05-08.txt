@@ -1,0 +1,2118 @@
+
+=== TABLE: Accounts ===
+  Select [text] size:100
+  Index [long] size:4
+  Designation [text] size:510
+  Type [text] size:510
+  Balance [currency] size:8
+  Credit Line [currency] size:8
+  Expiration Date [text] size:510
+  Institution Name [text] size:510
+  Street [text] size:510
+  City [text] size:510
+  State/Prov [text] size:510
+  Postal Code [text] size:510
+  -- ROWS: 0
+
+=== TABLE: Ailment ===
+  Select [text] size:100
+  Index [long] size:4
+  Ailment [text] size:510
+  Description [memo]
+  -- ROWS: 44
+
+=== TABLE: Barcode ===
+  Select [text] size:100
+  Index [long] size:4
+  Item ID [text] size:510
+  Cost [currency] size:8
+  Description [text] size:510
+  Barcode Number [text] size:510
+  -- ROWS: 0
+
+=== TABLE: BirdCareCmpl ===
+  Select [text] size:100
+  Index [long] size:4
+  Task ID [text] size:60
+  Cage/Bird ID [text] size:100
+  Task Description [text] size:400
+  Periodicity [text] size:30
+  Estimated Hours [text] size:20
+  Actual Hours [text] size:20
+  Index Date [text] size:100
+  Completion Date [datetime] size:8
+  Comments [memo]
+  Reference [memo]
+  Materials and Parts [memo]
+  Address Type [text] size:100
+  Business Name [text] size:200
+  First Name [text] size:100
+  MI [text] size:2
+  Last Name [text] size:100
+  Street [text] size:100
+  City [text] size:100
+  State [text] size:40
+  Zip [text] size:40
+  Phone [text] size:40
+  Fax [text] size:40
+  e-mail [text] size:120
+  ToNumber [long] size:4
+  -- ROWS: 0
+
+=== TABLE: BloodWork ===
+  Select [text] size:100
+  Index [long] size:4
+  Unique ID [text] size:510
+  Date [datetime] size:8
+  Glucose (mg/dL) [memo]
+  AST (U/L) [memo]
+  ALT (U/L) [memo]
+  Gamma (U/L) [memo]
+  Alk Ptse (U/L) [memo]
+  CK (U/L) [memo]
+  LDH (U/L) [memo]
+  Cholesterol (mg/dL) [memo]
+  T Protein (m/dL) [memo]
+  Phosphorous (mg/dL) [memo]
+  Calcium (mg/dL) [memo]
+  Sodium (mmol/L) [memo]
+  Potassium (mmol/L) [memo]
+  Chloride (mmol/L) [memo]
+  Bicarbonate (mmol/L) [memo]
+  Uric Acid (mg/dL) [memo]
+  Anion Gap (mmol/L) [memo]
+  Bile Acid [memo]
+  Billirubin [memo]
+  White Blood Cell Ct (x10^3/ul) [memo]
+  Hematocrit (%) [memo]
+  Thrombocyte Est [memo]
+  Heterophils [memo]
+  Lymphocytes [memo]
+  Monocytes [memo]
+  Morphology [memo]
+  Banded Heterophils Abso [memo]
+  Heterophil Absolute# [memo]
+  Lymphocyte Absolute# [memo]
+  Act Lymphocyte Absolute# [memo]
+  Monocyte Absolute# [memo]
+  Eosinophil Absolute# [memo]
+  Basophil Absolute# [memo]
+  Basophils [memo]
+  Eosinophils [memo]
+  Notes [memo]
+  ToNumber [double] size:8
+  -- ROWS: 0
+
+=== TABLE: BloodWorkArchive ===
+  Select [text] size:100
+  Index [long] size:4
+  Unique ID [text] size:510
+  Date [datetime] size:8
+  Glucose (mg/dL) [memo]
+  AST (U/L) [memo]
+  ALT (U/L) [memo]
+  Gamma (U/L) [memo]
+  Alk Ptse (U/L) [memo]
+  CK (U/L) [memo]
+  LDH (U/L) [memo]
+  Cholesterol (mg/dL) [memo]
+  T Protein (m/dL) [memo]
+  Phosphorous (mg/dL) [memo]
+  Calcium (mg/dL) [memo]
+  Sodium (mmol/L) [memo]
+  Potassium (mmol/L) [memo]
+  Chloride (mmol/L) [memo]
+  Bicarbonate (mmol/L) [memo]
+  Uric Acid (mg/dL) [memo]
+  Anion Gap (mmol/L) [memo]
+  Bile Acid [memo]
+  Billirubin [memo]
+  White Blood Cell Ct (x10^3/ul) [memo]
+  Hematocrit (%) [memo]
+  Thrombocyte Est [memo]
+  Heterophils [memo]
+  Lymphocytes [memo]
+  Monocytes [memo]
+  Morphology [memo]
+  Banded Heterophils Abso [memo]
+  Heterophil Absolute# [memo]
+  Lymphocyte Absolute# [memo]
+  Act Lymphocyte Absolute# [memo]
+  Monocyte Absolute# [memo]
+  Eosinophil Absolute# [memo]
+  Basophil Absolute# [memo]
+  Basophils [memo]
+  Eosinophils [memo]
+  Notes [memo]
+  ToNumber [double] size:8
+  -- ROWS: 0
+
+=== TABLE: BloodWorkDefault ===
+  Select [text] size:100
+  Index [long] size:4
+  SpeciesID [long] size:4
+  Glucose (mg/dL) [memo]
+  AST (U/L) [memo]
+  ALT (U/L) [memo]
+  Gamma (U/L) [memo]
+  Alk Ptse (U/L) [memo]
+  CK (U/L) [memo]
+  LDH (U/L) [memo]
+  Cholesterol (mg/dL) [memo]
+  T Protein (m/dL) [memo]
+  Phosphorous (mg/dL) [memo]
+  Calcium (mg/dL) [memo]
+  Sodium (mmol/L) [memo]
+  Potassium (mmol/L) [memo]
+  Chloride (mmol/L) [memo]
+  Bicarbonate (mmol/L) [memo]
+  Uric Acid (mg/dL) [memo]
+  Anion Gap (mmol/L) [memo]
+  Bile Acid [memo]
+  Billirubin [memo]
+  White Blood Cell Ct (x10^3/ul) [memo]
+  Hematocrit (%) [memo]
+  Thrombocyte Est [memo]
+  Heterophils [memo]
+  Lymphocytes [memo]
+  Monocytes [memo]
+  Morphology [memo]
+  Banded Heterophils Abso [memo]
+  Heterophil Absolute# [memo]
+  Lymphocyte Absolute# [memo]
+  Act Lymphocyte Absolute# [memo]
+  Monocyte Absolute# [memo]
+  Eosinophil Absolute# [memo]
+  Basophil Absolute# [memo]
+  Basophils [memo]
+  Eosinophils [memo]
+  ToNumber [double] size:8
+  -- ROWS: 0
+
+=== TABLE: Boarding ===
+  Select [text] size:100
+  Index [long] size:4
+  Date in [datetime] size:8
+  Date to go Home [datetime] size:8
+  Client Name [text] size:510
+  First Name [text] size:510
+  Last Name [text] size:510
+  Home Phone [text] size:40
+  Work Phone [text] size:40
+  Cell Phone [text] size:40
+  Street [text] size:100
+  City [text] size:100
+  State [text] size:40
+  Zip [text] size:40
+  Emergency Phone #1 [text] size:40
+  Emergency Phone #2 [text] size:40
+  Birds Name [text] size:510
+  Species [text] size:510
+  Location [text] size:510
+  Weight [double] size:8
+  Vet Check Date [datetime] size:8
+  CS Date [datetime] size:8
+  SA Date [datetime] size:8
+  Poly Date [datetime] size:8
+  Exam [text] size:20
+  S/A [text] size:20
+  C/S [text] size:20
+  Poly [text] size:20
+  Groom Beak [text] size:20
+  Groom Wing [text] size:20
+  Groom Nails [text] size:20
+  Vet Exam [text] size:20
+  Vet S/A [text] size:20
+  Vet C/S [text] size:20
+  Vet Poly [text] size:20
+  Comments [text] size:510
+  Toys [text] size:20
+  Carrier [text] size:20
+  Food [text] size:20
+  Food/Special Instructions [text] size:510
+  Person Name [text] size:200
+  Beak [text] size:20
+  Eyes [text] size:20
+  Nares [text] size:20
+  Ears [text] size:20
+  Head & Face Feathers [text] size:20
+  Head & Face Other [text] size:20
+  Head & Face None [text] size:20
+  Head & Face Comments [text] size:510
+  Chest [text] size:20
+  Abdomen [text] size:20
+  Vent [text] size:20
+  Back [text] size:20
+  Body Feathers [text] size:20
+  Body Other [text] size:20
+  Body None [text] size:20
+  Body Comments [text] size:510
+  Nails [text] size:20
+  Toes [text] size:20
+  Skin [text] size:20
+  Feet & Leg Function [text] size:20
+  Feet & Leg Feathers [text] size:20
+  Feet & Leg Other [text] size:20
+  Feet & Leg None [text] size:20
+  Feet & Leg Comments [text] size:510
+  Top [text] size:20
+  Underside [text] size:20
+  Wings Function [text] size:20
+  Wings Feathering [text] size:20
+  Wings Other [text] size:20
+  Wings None [text] size:20
+  Wings Comments [text] size:510
+  Medical Treatment [text] size:100
+  Cost [currency] size:8
+  Completed [boolean]
+  Sex [text] size:20
+  Status [text] size:100
+  ToNumber [double] size:8
+  -- ROWS: 0
+
+=== TABLE: BreedingPairsArchive ===
+  Select [text] size:100
+  Index [long] size:4
+  Clutch Number [text] size:40
+  Species [text] size:100
+  Male Unique ID [text] size:60
+  Male Name [text] size:34
+  Male Band No [text] size:40
+  Male Genotype [memo]
+  Male Phenotype [text] size:200
+  Female Unique ID [text] size:60
+  Female Name [text] size:34
+  Female Band No [text] size:40
+  Female Genotype [memo]
+  Female Phenotype [text] size:200
+  Cage Number [text] size:18
+  Date Set-up [datetime] size:8
+  Comments [memo]
+  Nest Box [text] size:20
+  Breeding Status [text] size:100
+  Number of Eggs [long] size:4
+  X1 [text] size:10
+  X2 [text] size:10
+  X3 [text] size:10
+  X4 [text] size:10
+  X5 [text] size:10
+  X6 [text] size:10
+  X7 [text] size:10
+  X8 [text] size:10
+  X9 [text] size:10
+  X10 [text] size:10
+  Species Number [text] size:20
+  Colors [memo]
+  ToNumber [long] size:4
+  -- ROWS: 55
+
+=== TABLE: BreedingResults ===
+  Select [text] size:100
+  Index [long] size:4
+  Species [text] size:100
+  Egg # [text] size:100
+  Clutch Number [text] size:40
+  Laid Date [datetime] size:8
+  Status [text] size:100
+  Hatch Date [datetime] size:8
+  Unique ID [text] size:60
+  Name [text] size:34
+  Band No [text] size:40
+  Sex [text] size:20
+  Genetic Appearance [text] size:200
+  Submitted [text] size:20
+  Expected Hatch Date [datetime] size:8
+  Male Parent ID [text] size:60
+  Male Parent Color [text] size:200
+  Female Parent ID [text] size:60
+  Female Parent Color [text] size:200
+  Banding Date [datetime] size:8
+  Foster [text] size:20
+  Fledging Date [datetime] size:8
+  ToNumber [double] size:8
+  Genotype [memo]
+  Week1 Weight [text] size:20
+  Week2 Weight [text] size:20
+  Week3 Weight [text] size:20
+  Week4 Weight [text] size:20
+  Birth Problems [memo]
+  Nest Problems [memo]
+  Illness/Treatments [memo]
+  Notes [memo]
+  Death Date [datetime] size:8
+  File Name [text] size:500
+  X1 [text] size:10
+  X2 [text] size:10
+  X3 [text] size:10
+  X4 [text] size:10
+  X5 [text] size:10
+  X6 [text] size:10
+  X7 [text] size:10
+  X8 [text] size:10
+  X9 [text] size:10
+  X10 [text] size:10
+  Handfed [text] size:20
+  Actual Band Date [datetime] size:8
+  Actual Fledge Date [datetime] size:8
+  Breeding Line [text] size:510
+  -- ROWS: 9
+
+=== TABLE: BreedingResultsArchive ===
+  Select [text] size:100
+  Index [long] size:4
+  Species [text] size:100
+  Egg # [text] size:100
+  Clutch Number [text] size:40
+  Laid Date [datetime] size:8
+  Status [text] size:100
+  Hatch Date [datetime] size:8
+  Unique ID [text] size:60
+  Name [text] size:34
+  Band No [text] size:40
+  Sex [text] size:20
+  Genetic Appearance [text] size:200
+  Submitted [text] size:20
+  Expected Hatch Date [datetime] size:8
+  Male Parent ID [text] size:60
+  Male Parent Color [text] size:200
+  Female Parent ID [text] size:60
+  Female Parent Color [text] size:200
+  Banding Date [datetime] size:8
+  Foster [text] size:20
+  Fledging Date [datetime] size:8
+  ToNumber [double] size:8
+  Genotype [memo]
+  Week1 Weight [text] size:20
+  Week2 Weight [text] size:20
+  Week3 Weight [text] size:20
+  Week4 Weight [text] size:20
+  Birth Problems [memo]
+  Nest Problems [memo]
+  Illness/Treatments [memo]
+  Notes [memo]
+  Death Date [datetime] size:8
+  File Name [text] size:500
+  X1 [text] size:10
+  X2 [text] size:10
+  X3 [text] size:10
+  X4 [text] size:10
+  X5 [text] size:10
+  X6 [text] size:10
+  X7 [text] size:10
+  X8 [text] size:10
+  X9 [text] size:10
+  X10 [text] size:10
+  Handfed [text] size:20
+  Actual Band Date [datetime] size:8
+  Actual Fledge Date [datetime] size:8
+  Breeding Line [text] size:510
+  -- ROWS: 245
+
+=== TABLE: BreedingResultsTemp ===
+  Select [text] size:100
+  Index [long] size:4
+  Species [text] size:100
+  Egg # [text] size:100
+  Clutch Number [text] size:40
+  Laid Date [datetime] size:8
+  Status [text] size:100
+  Hatch Date [datetime] size:8
+  Unique ID [text] size:60
+  Name [text] size:34
+  Band No [text] size:40
+  Sex [text] size:20
+  Genetic Appearance [text] size:200
+  Submitted [text] size:20
+  Expected Hatch Date [datetime] size:8
+  Male Parent ID [text] size:60
+  Male Parent Color [text] size:200
+  Female Parent ID [text] size:60
+  Female Parent Color [text] size:200
+  Banding Date [datetime] size:8
+  Foster [text] size:20
+  Fledging Date [datetime] size:8
+  Date Set-up [datetime] size:8
+  ToNumber [double] size:8
+  Genotype [memo]
+  Week1 Weight [text] size:20
+  Week2 Weight [text] size:20
+  Week3 Weight [text] size:20
+  Week4 Weight [text] size:20
+  Birth Problems [memo]
+  Nest Problems [memo]
+  Illness/Treatments [memo]
+  Notes [memo]
+  Death Date [datetime] size:8
+  File Name [text] size:500
+  X1 [text] size:10
+  X2 [text] size:10
+  X3 [text] size:10
+  X4 [text] size:10
+  X5 [text] size:10
+  X6 [text] size:10
+  X7 [text] size:10
+  X8 [text] size:10
+  X9 [text] size:10
+  X10 [text] size:10
+  Handfed [text] size:20
+  Actual Band Date [datetime] size:8
+  Actual Fledge Date [datetime] size:8
+  Breeding Line [text] size:510
+  -- ROWS: 3
+
+=== TABLE: Calendar ===
+  Select [text] size:100
+  Index [long] size:4
+  Date [datetime] size:8
+  Schedule Item [memo]
+  Notes [memo]
+  -- ROWS: 0
+
+=== TABLE: Contacts ===
+  Select [text] size:100
+  Index [long] size:4
+  Full Name [text] size:240
+  Last Name [text] size:100
+  First Name [text] size:100
+  MI [text] size:2
+  Home Address [text] size:100
+  Home City [text] size:100
+  Home State [text] size:40
+  Home Zip [text] size:40
+  Home Phone [text] size:40
+  Home FAX [text] size:40
+  Home Mobile Phone [text] size:40
+  Home e-mail [text] size:120
+  Home Web [text] size:200
+  Business Name [text] size:200
+  Business Address [text] size:100
+  Business City [text] size:100
+  Business State [text] size:40
+  Business Zip [text] size:40
+  Business Phone [text] size:40
+  Business FAX [text] size:40
+  Business Mobile Phone [text] size:40
+  Business e-mail [text] size:120
+  Business Web [text] size:200
+  Comments [memo]
+  Association [text] size:60
+  ToNumber [long] size:4
+  -- ROWS: 15
+
+=== TABLE: ContactTemp ===
+  Select [text] size:100
+  Index [long] size:4
+  Name [text] size:510
+  Street [text] size:510
+  City [text] size:510
+  State [text] size:510
+  Zip [text] size:510
+  -- ROWS: 0
+
+=== TABLE: DBTemplates ===
+  Select [text] size:100
+  Index [long] size:4
+  Name [text] size:510
+  FlockFields [memo]
+  AilmentFields [memo]
+  BirdCareFields [memo]
+  BirdCareCmplFields [memo]
+  BreedingFields [memo]
+  ContactsFields [memo]
+  ExpendituresFields [memo]
+  InternetFields [memo]
+  InvoiceFields [memo]
+  OffspringFields [memo]
+  ProductsFields [memo]
+  ProjectsFields [memo]
+  ProjectResultsFields [memo]
+  ReferenceFields [memo]
+  ServicesFields [memo]
+  ShowFields [memo]
+  SpeciesFields [memo]
+  -- ROWS: 0
+
+=== TABLE: Examination ===
+  Select [text] size:100
+  Index [long] size:4
+  Flock ID [text] size:60
+  Date [datetime] size:8
+  Eyes/Ears [text] size:510
+  Beak/Oral [text] size:510
+  Ab/Cloaca [text] size:510
+  Feet/Legs [text] size:510
+  Serum Chemistry [text] size:510
+  Vitamin D [text] size:510
+  Polyoma [text] size:510
+  Pachecos [text] size:510
+  Other [text] size:510
+  Cloacal Culture [text] size:510
+  Body Score [text] size:510
+  Weight [text] size:510
+  Feather Condition [text] size:510
+  Examiner [text] size:510
+  Exam Notes [memo]
+  ToNumber [double] size:8
+  -- ROWS: 0
+
+=== TABLE: ExaminationArchive ===
+  Select [text] size:100
+  Index [long] size:4
+  Flock ID [text] size:60
+  Date [datetime] size:8
+  Eyes/Ears [text] size:510
+  Beak/Oral [text] size:510
+  Ab/Cloaca [text] size:510
+  Feet/Legs [text] size:510
+  Serum Chemistry [text] size:510
+  Vitamin D [text] size:510
+  Polyoma [text] size:510
+  Pachecos [text] size:510
+  Other [text] size:510
+  Cloacal Culture [text] size:510
+  Body Score [text] size:510
+  Weight [text] size:510
+  Feather Condition [text] size:510
+  Examiner [text] size:510
+  Exam Notes [memo]
+  ToNumber [double] size:8
+  -- ROWS: 0
+
+=== TABLE: Expenditures ===
+  Select [text] size:100
+  Index [long] size:4
+  Category [text] size:200
+  Date [datetime] size:8
+  Description [text] size:510
+  Cost [double] size:8
+  Check No [text] size:100
+  Receipt No [text] size:100
+  Paid To [text] size:510
+  Remarks [memo]
+  Item ID [text] size:100
+  Account [text] size:510
+  Tax [currency] size:8
+  Posted [text] size:100
+  ToNumber [double] size:8
+  -- ROWS: 0
+
+=== TABLE: Documents ===
+  Select [text] size:100
+  Index [long] size:4
+  Name [text] size:510
+  Orientation [text] size:510
+  TopMargin [double] size:8
+  BottomMargin [double] size:8
+  LeftMargin [double] size:8
+  RightMargin [double] size:8
+  PictureHeight [double] size:8
+  PictureWidth [double] size:8
+  DrillDown [text] size:20
+  Contacts [boolean]
+  Invoices [boolean]
+  Flock [boolean]
+  Offspring [boolean]
+  Breeding [boolean]
+  -- ROWS: 10
+
+=== TABLE: BreedingLine ===
+  Select [text] size:100
+  Index [long] size:4
+  Line [text] size:510
+  Comments [memo]
+  -- ROWS: 0
+
+=== TABLE: ExpendituresArchive ===
+  Select [text] size:100
+  Index [long] size:4
+  Category [text] size:200
+  Date [datetime] size:8
+  Description [text] size:510
+  Cost [double] size:8
+  Check No [text] size:100
+  Receipt No [text] size:100
+  Paid To [text] size:510
+  Remarks [memo]
+  Item ID [text] size:100
+  Account [text] size:510
+  Tax [currency] size:8
+  Posted [text] size:100
+  ToNumber [double] size:8
+  -- ROWS: 0
+
+=== TABLE: FlockMembers ===
+  Select [text] size:100
+  Index [long] size:4
+  Species [text] size:100
+  Unique ID [text] size:60
+  Name [text] size:34
+  Band Number [text] size:40
+  Cage Number [text] size:18
+  Phenotype [text] size:200
+  Genotype [memo]
+  Sex [text] size:20
+  Breeding Status [text] size:40
+  Clutch Number [text] size:40
+  Acquisition Method [text] size:40
+  Hatch Date [datetime] size:8
+  Birth Problems [memo]
+  Nest Problems [memo]
+  Illness/Treatments [memo]
+  Week1 Weight [text] size:20
+  Week2 Weight [text] size:20
+  Week3 Weight [text] size:20
+  Week4 Weight [text] size:20
+  1Year Weight [text] size:20
+  Breeding Problems [memo]
+  Comments [memo]
+  Estimated Value [double] size:8
+  Sellers Type Address [text] size:100
+  Sellers First Name [text] size:100
+  Sellers MI [text] size:2
+  Sellers Last Name [text] size:100
+  Sellers Business Name [text] size:200
+  Receipt Date [datetime] size:8
+  Cost [double] size:8
+  Sellers Address [text] size:100
+  Sellers City [text] size:100
+  Sellers State [text] size:40
+  Sellers Zip Code [text] size:40
+  Sellers Phone [text] size:40
+  Sellers FAX [text] size:40
+  Sellers e-mail [text] size:120
+  Sold Date [datetime] size:8
+  Purchasers Type Address [text] size:100
+  Purchasers First Name [text] size:100
+  Purchasers MI [text] size:2
+  Purchasers Last Name [text] size:100
+  Purchasers Business Name [text] size:200
+  Purchasers Address [text] size:100
+  Purchasers City [text] size:100
+  Purchasers State [text] size:40
+  Purchasers Zip Code [text] size:40
+  Purchasers Phone [text] size:40
+  Purchasers Fax [text] size:40
+  Purchasers e-mail [text] size:120
+  Purchase Price [double] size:8
+  Death Date [datetime] size:8
+  Death Cause [memo]
+  X1 [text] size:10
+  X2 [text] size:10
+  X3 [text] size:10
+  X4 [text] size:10
+  X5 [text] size:10
+  X6 [text] size:10
+  X7 [text] size:10
+  X8 [text] size:10
+  X9 [text] size:10
+  X10 [text] size:10
+  Show Quality [text] size:100
+  Lost Date [datetime] size:8
+  Sell [text] size:510
+  General Comments [memo]
+  Parent Raised [text] size:20
+  Field 2 [text] size:510
+  Field 3 [text] size:510
+  Field 4 [text] size:510
+  Field 5 [text] size:510
+  Seeds [memo]
+  Pulses [memo]
+  Fruits [memo]
+  Vegetables [memo]
+  Misc [memo]
+  Diet Remarks [memo]
+  Breeding Line [text] size:510
+  Field 1 [text] size:510
+  ToNumber [double] size:8
+  -- ROWS: 87
+
+=== TABLE: FlockMembersArchive ===
+  Select [text] size:100
+  Index [long] size:4
+  Species [text] size:100
+  Unique ID [text] size:60
+  Name [text] size:34
+  Band Number [text] size:40
+  Cage Number [text] size:18
+  Phenotype [text] size:200
+  Genotype [memo]
+  Sex [text] size:20
+  Breeding Status [text] size:40
+  Clutch Number [text] size:40
+  Acquisition Method [text] size:40
+  Hatch Date [datetime] size:8
+  Birth Problems [memo]
+  Nest Problems [memo]
+  Illness/Treatments [memo]
+  Week1 Weight [text] size:20
+  Week2 Weight [text] size:20
+  Week3 Weight [text] size:20
+  Week4 Weight [text] size:20
+  1Year Weight [text] size:20
+  Breeding Problems [memo]
+  Comments [memo]
+  Estimated Value [double] size:8
+  Sellers Type Address [text] size:100
+  Sellers First Name [text] size:100
+  Sellers MI [text] size:2
+  Sellers Last Name [text] size:100
+  Sellers Business Name [text] size:200
+  Receipt Date [datetime] size:8
+  Cost [double] size:8
+  Sellers Address [text] size:100
+  Sellers City [text] size:100
+  Sellers State [text] size:40
+  Sellers Zip Code [text] size:40
+  Sellers Phone [text] size:40
+  Sellers FAX [text] size:40
+  Sellers e-mail [text] size:120
+  Sold Date [datetime] size:8
+  Purchasers Type Address [text] size:100
+  Purchasers First Name [text] size:100
+  Purchasers MI [text] size:2
+  Purchasers Last Name [text] size:100
+  Purchasers Business Name [text] size:200
+  Purchasers Address [text] size:100
+  Purchasers City [text] size:100
+  Purchasers State [text] size:40
+  Purchasers Zip Code [text] size:40
+  Purchasers Phone [text] size:40
+  Purchasers Fax [text] size:40
+  Purchasers e-mail [text] size:120
+  Purchase Price [double] size:8
+  Death Date [datetime] size:8
+  Death Cause [memo]
+  X1 [text] size:10
+  X2 [text] size:10
+  X3 [text] size:10
+  X4 [text] size:10
+  X5 [text] size:10
+  X6 [text] size:10
+  X7 [text] size:10
+  X8 [text] size:10
+  X9 [text] size:10
+  X10 [text] size:10
+  Show Quality [text] size:100
+  Lost Date [datetime] size:8
+  General Comments [memo]
+  Parent Raised [text] size:20
+  Field 2 [text] size:510
+  Field 3 [text] size:510
+  Field 4 [text] size:510
+  Field 5 [text] size:510
+  Seeds [memo]
+  Pulses [memo]
+  Fruits [memo]
+  Vegetables [memo]
+  Misc [memo]
+  Diet Remarks [memo]
+  Breeding Line [text] size:510
+  Field 1 [text] size:510
+  ToNumber [double] size:8
+  -- ROWS: 204
+
+=== TABLE: Incubation ===
+  Select [text] size:100
+  Index [long] size:4
+  Egg ID [long] size:4
+  Clutch Number [text] size:40
+  Male Unique ID [text] size:60
+  Female Unique ID [text] size:60
+  Male Band Number [text] size:40
+  Female Band Number [text] size:40
+  Species [text] size:100
+  Date [datetime] size:8
+  Time [text] size:40
+  Day [long] size:4
+  Weight [double] size:8
+  Temperature [double] size:8
+  Humidity [double] size:8
+  Incubator Number [text] size:100
+  Fertile [boolean]
+  Hatched [boolean]
+  Comments [memo]
+  Date Laid [datetime] size:8
+  ToNumber [double] size:8
+  -- ROWS: 1
+
+=== TABLE: IncubationArchive ===
+  Select [text] size:100
+  Index [long] size:4
+  Egg ID [long] size:4
+  Clutch Number [text] size:40
+  Male Unique ID [text] size:60
+  Female Unique ID [text] size:60
+  Male Band Number [text] size:40
+  Female Band Number [text] size:40
+  Species [text] size:100
+  Date [datetime] size:8
+  Time [text] size:40
+  Day [long] size:4
+  Weight [double] size:8
+  Temperature [double] size:8
+  Humidity [double] size:8
+  Incubator Number [text] size:100
+  Fertile [boolean]
+  Hatched [boolean]
+  Comments [memo]
+  Date Laid [datetime] size:8
+  ToNumber [double] size:8
+  -- ROWS: 0
+
+=== TABLE: InternetArchive ===
+  Select [text] size:100
+  Index [long] size:4
+  Internet Site [text] size:200
+  Title [text] size:200
+  Contents [text] size:200
+  Page1 Address [text] size:200
+  Page1 Information [text] size:200
+  Page2 Address [text] size:200
+  Page2 Information [text] size:200
+  Page3 Address [text] size:200
+  Page3 Information [text] size:200
+  Page4 Address [text] size:200
+  Page4 Information [text] size:200
+  Page5 Address [text] size:200
+  Page5 Information [text] size:200
+  Page6 Address [text] size:200
+  Page6 Information [text] size:200
+  e-mail [text] size:120
+  ToNumber [long] size:4
+  -- ROWS: 0
+
+=== TABLE: InvoiceItems ===
+  Select [text] size:100
+  Index [long] size:4
+  Invoice Number [text] size:100
+  Item ID [text] size:100
+  Item Description [text] size:500
+  Quantity [double] size:8
+  Unit Price [double] size:8
+  Extended Price [double] size:8
+  ToNumber [long] size:4
+  -- ROWS: 12
+
+=== TABLE: InvoiceItemsArchive ===
+  Select [text] size:100
+  Index [long] size:4
+  Invoice Number [text] size:100
+  Item ID [text] size:100
+  Item Description [text] size:500
+  Quantity [double] size:8
+  Unit Price [double] size:8
+  Extended Price [double] size:8
+  ToNumber [long] size:4
+  -- ROWS: 0
+
+=== TABLE: InvoiceItemsTemp ===
+  Select [text] size:100
+  Index [long] size:4
+  Invoice Number [text] size:100
+  Item ID [text] size:100
+  Item Description [text] size:500
+  Quantity [double] size:8
+  Unit Price [double] size:8
+  Extended Price [double] size:8
+  Original Index [long] size:4
+  Invoice Index [long] size:4
+  -- ROWS: 0
+
+=== TABLE: Invoices ===
+  Select [text] size:100
+  Index [long] size:4
+  Invoice Number [text] size:100
+  Invoice Date [datetime] size:8
+  First Name [text] size:100
+  MI [text] size:2
+  Last Name [text] size:100
+  Business Name [text] size:200
+  Type Address [text] size:100
+  Street [text] size:100
+  City [text] size:100
+  State [text] size:40
+  Zip [text] size:40
+  Phone [text] size:40
+  Fax [text] size:40
+  e-mail [text] size:120
+  SubTotal [double] size:8
+  Shipping and Handling [double] size:8
+  Tax Rate [double] size:8
+  Tax [double] size:8
+  Total [double] size:8
+  Payment [double] size:8
+  Balance [double] size:8
+  Payment Method [text] size:100
+  CC Name [text] size:100
+  CC Type [text] size:100
+  CC Number [text] size:100
+  CC Exp Date [text] size:100
+  Comments [memo]
+  ToNumber [long] size:4
+  -- ROWS: 9
+
+=== TABLE: Location ===
+  Select [text] size:100
+  Index [long] size:4
+  Location [text] size:510
+  ToNumber [double] size:8
+  -- ROWS: 0
+
+=== TABLE: Log ===
+  Index [long] size:4
+  DateTime [datetime] size:8
+  FileName [text] size:200
+  FilePath [text] size:510
+  -- ROWS: 0
+
+=== TABLE: NestboxTemp ===
+  Select [text] size:100
+  Index [long] size:4
+  Clutch Number [text] size:100
+  Date Set-up [datetime] size:8
+  Cage Number [text] size:18
+  Male Phenotype [text] size:200
+  Male Band No [text] size:40
+  Female Phenotype [text] size:200
+  Female Band No [text] size:40
+  Round 1 Number [memo]
+  Round 1 Number Laid [memo]
+  Round 1 Fertile [memo]
+  Round 1 Clear [memo]
+  Round 1 DIS [memo]
+  Round 1 First Laid [datetime] size:8
+  Round 1 Number Hatched [memo]
+  Round 2 Number [memo]
+  Round 2 Number Laid [memo]
+  Round 2 Fertile [memo]
+  Round 2 Clear [memo]
+  Round 2 DIS [memo]
+  Round 2 First Laid [datetime] size:8
+  Round 2 Number Hatched [memo]
+  Round 3 Number [memo]
+  Round 3 Number Laid [memo]
+  Round 3 Fertile [memo]
+  Round 3 Clear [memo]
+  Round 3 DIS [memo]
+  Round 3 First Laid [datetime] size:8
+  Round 3 Number Hatched [memo]
+  1Laid [datetime] size:8
+  1Hatched [datetime] size:8
+  1BandNo [memo]
+  2Laid [datetime] size:8
+  2Hatched [datetime] size:8
+  2BandNo [memo]
+  3Laid [datetime] size:8
+  3Hatched [datetime] size:8
+  3BandNo [memo]
+  4Laid [datetime] size:8
+  4Hatched [datetime] size:8
+  4BandNo [memo]
+  5Laid [datetime] size:8
+  5Hatched [datetime] size:8
+  5BandNo [memo]
+  6Laid [datetime] size:8
+  6Hatched [datetime] size:8
+  6BandNo [memo]
+  7Laid [datetime] size:8
+  7Hatched [datetime] size:8
+  7BandNo [memo]
+  8Laid [datetime] size:8
+  8Hatched [datetime] size:8
+  8BandNo [memo]
+  9Laid [datetime] size:8
+  9Hatched [datetime] size:8
+  9BandNo [memo]
+  10Laid [datetime] size:8
+  10Hatched [datetime] size:8
+  10BandNo [memo]
+  11Laid [datetime] size:8
+  11Hatched [datetime] size:8
+  11BandNo [memo]
+  12Laid [datetime] size:8
+  12Hatched [datetime] size:8
+  12BandNo [memo]
+  13Laid [datetime] size:8
+  13Hatched [datetime] size:8
+  13BandNo [memo]
+  14Laid [datetime] size:8
+  14Hatched [datetime] size:8
+  14BandNo [memo]
+  15Laid [datetime] size:8
+  15Hatched [datetime] size:8
+  15BandNo [memo]
+  16Laid [datetime] size:8
+  16Hatched [datetime] size:8
+  16BandNo [memo]
+  17Laid [datetime] size:8
+  17Hatched [datetime] size:8
+  17BandNo [memo]
+  -- ROWS: 0
+
+=== TABLE: OffspringRecords ===
+  Select [text] size:100
+  Index [long] size:4
+  Species [text] size:100
+  Unique ID [text] size:60
+  Name [text] size:34
+  Band Number [text] size:40
+  Cage Number [text] size:18
+  Clutch Number [text] size:40
+  Sex [text] size:20
+  Hatch Date [datetime] size:8
+  Phenotype [text] size:200
+  Genotype [memo]
+  Handfed [text] size:20
+  Committed [text] size:20
+  Committed To [text] size:150
+  Week1 Weight [text] size:20
+  Week2 Weight [text] size:20
+  Week3 Weight [text] size:20
+  Week4 Weight [text] size:20
+  1Year Weight [text] size:20
+  Male Parent ID [text] size:60
+  Male Parent Name [text] size:34
+  Male Parent Band No [text] size:40
+  Male Parent Genotype [memo]
+  Male Parent Phenotype [text] size:200
+  Female Parent ID [text] size:60
+  Female Parent Name [text] size:34
+  Female Parent Band No [text] size:40
+  Female Parent Genotype [memo]
+  Female Parent Phenotype [text] size:200
+  Birth Problems [memo]
+  Nest Problems [memo]
+  Illness/Treatments [memo]
+  Comments [memo]
+  Final Status [text] size:40
+  Date of Status [datetime] size:8
+  Type Address [text] size:100
+  Sold to First Name [text] size:100
+  Sold to MI [text] size:2
+  Sold to Last Name [text] size:100
+  Sold to Business Name [text] size:200
+  Sold to Address [text] size:100
+  Sold to City [text] size:100
+  Sold to State [text] size:40
+  Sold to Zip Code [text] size:40
+  Sold to Phone [text] size:40
+  Sold to FAX [text] size:40
+  Sold to e-mail [text] size:120
+  Sale Price [double] size:8
+  Date of Death [datetime] size:8
+  Cause of Death [memo]
+  Submitted1 [text] size:24
+  X1 [text] size:10
+  X2 [text] size:10
+  X3 [text] size:10
+  X4 [text] size:10
+  X5 [text] size:10
+  X6 [text] size:10
+  X7 [text] size:10
+  X8 [text] size:10
+  X9 [text] size:10
+  X10 [text] size:10
+  File Name [text] size:500
+  Signature Title [text] size:510
+  Maturity Date [datetime] size:8
+  Banding Date [datetime] size:8
+  Fledging Date [datetime] size:8
+  ToNumber [double] size:8
+  Seeds [memo]
+  Pulses [memo]
+  Fruits [memo]
+  Vegetables [memo]
+  Misc [memo]
+  Diet Remarks [memo]
+  Breeding Line [text] size:510
+  -- ROWS: 18
+
+=== TABLE: OffspringRecordsArchive ===
+  Select [text] size:100
+  Index [long] size:4
+  Species [text] size:100
+  Unique ID [text] size:60
+  Name [text] size:34
+  Band Number [text] size:40
+  Cage Number [text] size:18
+  Clutch Number [text] size:40
+  Sex [text] size:20
+  Hatch Date [datetime] size:8
+  Phenotype [text] size:200
+  Genotype [memo]
+  Handfed [text] size:20
+  Committed [text] size:20
+  Committed To [text] size:150
+  Week1 Weight [text] size:20
+  Week2 Weight [text] size:20
+  Week3 Weight [text] size:20
+  Week4 Weight [text] size:20
+  1Year Weight [text] size:20
+  Male Parent ID [text] size:60
+  Male Parent Name [text] size:34
+  Male Parent Band No [text] size:40
+  Male Parent Genotype [memo]
+  Male Parent Phenotype [text] size:200
+  Female Parent ID [text] size:60
+  Female Parent Name [text] size:34
+  Female Parent Band No [text] size:40
+  Female Parent Genotype [memo]
+  Female Parent Phenotype [text] size:200
+  Birth Problems [memo]
+  Nest Problems [memo]
+  Illness/Treatments [memo]
+  Comments [memo]
+  Final Status [text] size:40
+  Date of Status [datetime] size:8
+  Type Address [text] size:100
+  Sold to First Name [text] size:100
+  Sold to MI [text] size:2
+  Sold to Last Name [text] size:100
+  Sold to Business Name [text] size:200
+  Sold to Address [text] size:100
+  Sold to City [text] size:100
+  Sold to State [text] size:40
+  Sold to Zip Code [text] size:40
+  Sold to Phone [text] size:40
+  Sold to FAX [text] size:40
+  Sold to e-mail [text] size:120
+  Sale Price [double] size:8
+  Date of Death [datetime] size:8
+  Cause of Death [memo]
+  Submitted1 [text] size:24
+  X1 [text] size:10
+  X2 [text] size:10
+  X3 [text] size:10
+  X4 [text] size:10
+  X5 [text] size:10
+  X6 [text] size:10
+  X7 [text] size:10
+  X8 [text] size:10
+  X9 [text] size:10
+  X10 [text] size:10
+  Maturity Date [datetime] size:8
+  Banding Date [datetime] size:8
+  Fledging Date [datetime] size:8
+  ToNumber [long] size:4
+  Seeds [memo]
+  Pulses [memo]
+  Fruits [memo]
+  Vegetables [memo]
+  Misc [memo]
+  Diet Remarks [memo]
+  Breeding Line [text] size:510
+  -- ROWS: 22
+
+=== TABLE: Options ===
+  ID [long] size:4
+  Male [text] size:20
+  Female [text] size:20
+  Name [text] size:510
+  Street [text] size:200
+  City [text] size:200
+  State [text] size:200
+  Zip [text] size:100
+  Phone [text] size:100
+  Fax [text] size:100
+  e-mail [text] size:120
+  Closing [text] size:510
+  Signature Title [text] size:508
+  Backup Location [text] size:510
+  Backup Type [text] size:100
+  Last Location [text] size:510
+  Backup Date [datetime] size:8
+  Day [text] size:100
+  Time [text] size:100
+  Last Date [datetime] size:8
+  InvUpdate [text] size:100
+  Name1 [text] size:510
+  Type1 [text] size:510
+  Name2 [text] size:510
+  Type2 [text] size:510
+  Name3 [text] size:510
+  Type3 [text] size:510
+  Name4 [text] size:510
+  Type4 [text] size:510
+  Name5 [text] size:510
+  Type5 [text] size:510
+  XP DB [text] size:100
+  Contract Name [text] size:510
+  Contract Filing [text] size:510
+  -- ROWS: 1
+
+=== TABLE: Orders ===
+  Select [text] size:100
+  Index [long] size:4
+  Order ID [text] size:100
+  Date [datetime] size:8
+  Name [text] size:360
+  Street [text] size:200
+  City [text] size:200
+  State/Prov [text] size:200
+  Postal Code [text] size:40
+  Phone [text] size:40
+  e-mail [text] size:200
+  Item ID [text] size:510
+  Item Description [text] size:510
+  Quantity [double] size:8
+  Availability Date [datetime] size:8
+  Deposit [currency] size:8
+  Completed [boolean]
+  Comments [memo]
+  ToNumber [double] size:8
+  -- ROWS: 0
+
+=== TABLE: Pictures ===
+  Select [text] size:100
+  Index [long] size:4
+  File Name [text] size:500
+  Unique ID [text] size:60
+  Name [text] size:34
+  Band Number [text] size:40
+  File Path [text] size:510
+  Report Default [memo]
+  Date [datetime] size:8
+  ToNumber [long] size:4
+  -- ROWS: 2
+
+=== TABLE: PicturesArchive ===
+  Select [text] size:100
+  Index [long] size:4
+  File Name [text] size:500
+  Unique ID [text] size:60
+  Name [text] size:34
+  Band Number [text] size:40
+  File Path [text] size:510
+  Report Default [memo]
+  Date [datetime] size:8
+  ToNumber [long] size:4
+  -- ROWS: 47
+
+=== TABLE: Products ===
+  Select [text] size:100
+  Index [long] size:4
+  Item ID [text] size:510
+  Category [text] size:510
+  Description [text] size:510
+  Cost [currency] size:8
+  Qty On Hand [double] size:8
+  Last Updated [datetime] size:8
+  Notes [memo]
+  Barcode Number [text] size:510
+  Desired Quantity [double] size:8
+  ToNumber [double] size:8
+  -- ROWS: 0
+
+=== TABLE: ProjectFields ===
+  Select [text] size:100
+  Index [long] size:4
+  Project [text] size:510
+  Date [text] size:100
+  Field2 [memo]
+  Field3 [memo]
+  Field4 [memo]
+  Field5 [memo]
+  Field6 [memo]
+  Field7 [memo]
+  Field8 [memo]
+  Field9 [memo]
+  Field10 [memo]
+  Field11 [memo]
+  Field12 [memo]
+  Field13 [memo]
+  Field14 [memo]
+  Field15 [memo]
+  Field16 [memo]
+  Field17 [memo]
+  Field18 [memo]
+  Field19 [memo]
+  Field20 [memo]
+  Field21 [memo]
+  Field22 [memo]
+  Field23 [memo]
+  Field24 [memo]
+  Field25 [memo]
+  Field26 [memo]
+  Field27 [memo]
+  Field28 [memo]
+  Field29 [memo]
+  Field30 [memo]
+  Field31 [memo]
+  Field32 [memo]
+  Field33 [memo]
+  Field34 [memo]
+  Field35 [memo]
+  Field36 [memo]
+  Field37 [memo]
+  Field38 [memo]
+  Field39 [memo]
+  Field40 [memo]
+  Field41 [memo]
+  Field42 [memo]
+  Field43 [memo]
+  Field44 [memo]
+  Field45 [memo]
+  Field46 [memo]
+  Field47 [memo]
+  Field48 [memo]
+  Field49 [memo]
+  Field50 [memo]
+  Field51 [memo]
+  Field52 [memo]
+  Field53 [memo]
+  Field54 [memo]
+  Field55 [memo]
+  Field56 [memo]
+  Field57 [memo]
+  Field58 [memo]
+  Field59 [memo]
+  Field60 [memo]
+  ToNumber [double] size:8
+  -- ROWS: 0
+
+=== TABLE: Projects ===
+  Select [text] size:100
+  Index [long] size:4
+  Project [text] size:510
+  Species [text] size:100
+  Unique ID [text] size:510
+  Band Number [text] size:40
+  Cage Number [text] size:18
+  Sex [text] size:20
+  Date [datetime] size:8
+  Field2 [memo]
+  Field3 [memo]
+  Field4 [memo]
+  Field5 [memo]
+  Field6 [memo]
+  Field7 [memo]
+  Field8 [memo]
+  Field9 [memo]
+  Field10 [memo]
+  Field11 [memo]
+  Field12 [memo]
+  Field13 [memo]
+  Field14 [memo]
+  Field15 [memo]
+  Field16 [memo]
+  Field17 [memo]
+  Field18 [memo]
+  Field19 [memo]
+  Field20 [memo]
+  Field21 [memo]
+  Field22 [memo]
+  Field23 [memo]
+  Field24 [memo]
+  Field25 [memo]
+  Field26 [memo]
+  Field27 [memo]
+  Field28 [memo]
+  Field29 [memo]
+  Field30 [memo]
+  Field31 [memo]
+  Field32 [memo]
+  Field33 [memo]
+  Field34 [memo]
+  Field35 [memo]
+  Field36 [memo]
+  Field37 [memo]
+  Field38 [memo]
+  Field39 [memo]
+  Field40 [memo]
+  Field41 [memo]
+  Field42 [memo]
+  Field43 [memo]
+  Field44 [memo]
+  Field45 [memo]
+  Field46 [memo]
+  Field47 [memo]
+  Field48 [memo]
+  Field49 [memo]
+  Field50 [memo]
+  Field51 [memo]
+  Field52 [memo]
+  Field53 [memo]
+  Field54 [memo]
+  Field55 [memo]
+  Field56 [memo]
+  Field57 [memo]
+  Field58 [memo]
+  Field59 [memo]
+  Field60 [memo]
+  ToNumber [double] size:8
+  -- ROWS: 0
+
+=== TABLE: ReferencesArchive ===
+  Select [text] size:100
+  Index [long] size:4
+  Title [text] size:200
+  Author [text] size:200
+  Topic [text] size:200
+  Magazine Name [text] size:200
+  Magazine Issue [datetime] size:8
+  Magazine Pages [text] size:100
+  Publication Name [text] size:200
+  Publication Issue [datetime] size:8
+  Publication Pages [text] size:100
+  Text Book Name [text] size:200
+  Text Book Edition [text] size:100
+  Text Book Pages [text] size:100
+  Comments [memo]
+  File Name [memo]
+  ToNumber [long] size:4
+  -- ROWS: 0
+
+=== TABLE: ResultsReport ===
+  Index [long] size:4
+  Species [text] size:200
+  Egg # [text] size:100
+  Clutch Number [text] size:100
+  Select [text] size:100
+  -- ROWS: 0
+
+=== TABLE: Routines ===
+  Select [text] size:100
+  Index [long] size:4
+  Event [text] size:510
+  Time [text] size:100
+  Duration [text] size:100
+  Days [text] size:100
+  Exclusions [memo]
+  ToNumber [double] size:8
+  -- ROWS: 0
+
+=== TABLE: Services ===
+  Select [text] size:100
+  Index [long] size:4
+  Service ID [text] size:510
+  Category [text] size:510
+  Description [text] size:510
+  Cost [currency] size:8
+  Last Updated [datetime] size:8
+  Notes [memo]
+  ToNumber [double] size:8
+  -- ROWS: 0
+
+=== TABLE: ShowAwards ===
+  Select [text] size:100
+  Index [long] size:4
+  Species [text] size:100
+  Unique ID [text] size:60
+  Name [text] size:34
+  Band No [text] size:40
+  Color [text] size:200
+  Sex [text] size:20
+  Division [text] size:100
+  Section [text] size:100
+  Class [text] size:100
+  Placed [text] size:100
+  Points [long] size:4
+  Judge Name [text] size:100
+  Date [datetime] size:8
+  Club Name [text] size:200
+  Show Location [text] size:200
+  Comments [memo]
+  Rating #1 [text] size:100
+  Rating #2 [text] size:100
+  Rating #3 [text] size:100
+  Rating #4 [text] size:100
+  Rating #5 [text] size:100
+  Rating #6 [text] size:100
+  Rating #7 [text] size:100
+  Rating #8 [text] size:100
+  Rating #9 [text] size:100
+  Rating #10 [text] size:100
+  Rating #11 [text] size:100
+  Rating #12 [text] size:100
+  Rating #13 [text] size:100
+  Rating #14 [text] size:100
+  Rating #15 [text] size:100
+  Rating #16 [text] size:100
+  Rating #17 [text] size:100
+  ToNumber [long] size:4
+  -- ROWS: 0
+
+=== TABLE: Species ===
+  Select [text] size:100
+  Index [long] size:4
+  Species [text] size:200
+  Incubation Period [long] size:4
+  Recessive Variety #1 [memo]
+  Recessive Symbol #1 [memo]
+  Recessive Variety #2 [memo]
+  Recessive Symbol #2 [memo]
+  Recessive Variety #3 [memo]
+  Recessive Symbol #3 [memo]
+  Recessive Variety #4 [memo]
+  Recessive Symbol #4 [memo]
+  Recessive Variety #5 [memo]
+  Recessive Symbol #5 [memo]
+  Recessive Variety #6 [memo]
+  Recessive Symbol #6 [memo]
+  Recessive Variety #7 [memo]
+  Recessive Symbol #7 [memo]
+  Recessive Variety #8 [memo]
+  Recessive Symbol #8 [memo]
+  Recessive Variety #9 [memo]
+  Recessive Symbol #9 [memo]
+  Recessive Variety #10 [memo]
+  Recessive Symbol #10 [memo]
+  Recessive Variety #11 [memo]
+  Recessive Symbol #11 [memo]
+  Recessive Variety #12 [memo]
+  Recessive Symbol #12 [memo]
+  Recessive Variety #13 [memo]
+  Recessive Symbol #13 [memo]
+  Part Dominant Variety #1 [memo]
+  Part Dominant Symbol #1 [memo]
+  Part Dominant Variety #2 [memo]
+  Part Dominant Symbol #2 [memo]
+  Part Dominant Variety #3 [memo]
+  Part Dominant Symbol #3 [memo]
+  Part Dominant Variety #4 [memo]
+  Part Dominant Symbol #4 [memo]
+  Part Dominant Variety #5 [memo]
+  Part Dominant Symbol #5 [memo]
+  Full Dominant Variety #1 [memo]
+  Full Dominant Symbol #1 [memo]
+  Full Dominant Variety #2 [memo]
+  Full Dominant Symbol #2 [memo]
+  Full Dominant Variety #3 [memo]
+  Full Dominant Symbol #3 [memo]
+  Full Dominant Variety #4 [memo]
+  Full Dominant Symbol #4 [memo]
+  Full Dominant Variety #5 [memo]
+  Full Dominant Symbol #5 [memo]
+  Sex Linked Variety #1 [memo]
+  Sex Linked Symbol #1 [memo]
+  Sex Linked Variety #2 [memo]
+  Sex Linked Symbol #2 [memo]
+  Sex Linked Variety #3 [memo]
+  Sex Linked Symbol #3 [memo]
+  Sex Linked Variety #4 [memo]
+  Sex Linked Symbol #4 [memo]
+  Sex Linked Variety #5a [memo]
+  Sex Linked Symbol #5a [memo]
+  Sex Linked Variety #5b [memo]
+  Sex Linked Symbol #5b [memo]
+  Sex Linked Variety #5c [memo]
+  Sex Linked Symbol #5c [memo]
+  Sex Linked Variety #5d [memo]
+  Sex Linked Symbol #5d [memo]
+  Sex Linked Variety #6a [memo]
+  Sex Linked Symbol #6a [memo]
+  Sex Linked Variety #6b [memo]
+  Sex Linked Symbol #6b [memo]
+  Sex Linked Variety #6c [memo]
+  Sex Linked Symbol #6c [memo]
+  Sex Linked Variety #6d [memo]
+  Sex Linked Symbol #6d [memo]
+  Multiple #1 Variety #1 [memo]
+  Multiple #1 Symbol #1 [memo]
+  Multiple #1 Variety #2 [memo]
+  Multiple #1 Symbol #2 [memo]
+  Multiple #1 Variety #3 [memo]
+  Multiple #1 Symbol #3 [memo]
+  Multiple #1 Variety #4 [memo]
+  Multiple #1 Symbol #4 [memo]
+  Multiple #2 Variety #1 [memo]
+  Multiple #2 Symbol #1 [memo]
+  Multiple #2 Variety #2 [memo]
+  Multiple #2 Symbol #2 [memo]
+  Multiple #2 Variety #3 [memo]
+  Multiple #2 Symbol #3 [memo]
+  Multiple #2 Variety #4 [memo]
+  Multiple #2 Symbol #4 [memo]
+  Multiple #3 Variety #1 [memo]
+  Multiple #3 Symbol #1 [memo]
+  Multiple #3 Variety #2 [memo]
+  Multiple #3 Symbol #2 [memo]
+  Multiple #3 Variety #3 [memo]
+  Multiple #3 Symbol #3 [memo]
+  Multiple #3 Variety #4 [memo]
+  Multiple #3 Symbol #4 [memo]
+  Recessive Term [memo]
+  Full Dominant Term [memo]
+  Part Dominant Term [memo]
+  Wild Type Term [memo]
+  Sex1Dominant [memo]
+  Sex2Dominant [memo]
+  Sex3Dominant [memo]
+  Sex4Dominant [memo]
+  Banding Period [long] size:4
+  Species Number [long] size:4
+  Fledging Period [long] size:4
+  Maturity Period [long] size:4
+  Other Name [text] size:510
+  ToNumber [double] size:8
+  -- ROWS: 95
+
+=== TABLE: SpecieTerms ===
+  Select [text] size:100
+  Index [long] size:4
+  Species [text] size:200
+  Term1A [memo]
+  Term1B [memo]
+  Replace1 [memo]
+  Term2A [memo]
+  Term2B [memo]
+  Replace2 [memo]
+  Term3A [memo]
+  Term3B [memo]
+  Replace3 [memo]
+  Term4A [memo]
+  Term4B [memo]
+  Replace4 [memo]
+  Term5A [memo]
+  Term5B [memo]
+  Replace5 [memo]
+  Term6A [memo]
+  Term6B [memo]
+  Replace6 [memo]
+  Term7A [memo]
+  Term7B [memo]
+  Replace7 [memo]
+  Term8A [memo]
+  Term8B [memo]
+  Replace8 [memo]
+  Term9A [memo]
+  Term9B [memo]
+  Replace9 [memo]
+  Term10A [memo]
+  Term10B [memo]
+  Replace10 [memo]
+  Term11A [memo]
+  Term11B [memo]
+  Replace11 [memo]
+  Term12A [memo]
+  Term12B [memo]
+  Replace12 [memo]
+  Term13A [memo]
+  Term13B [memo]
+  Replace13 [memo]
+  Term14A [memo]
+  Term14B [memo]
+  Replace14 [memo]
+  Term15A [memo]
+  Term15B [memo]
+  Replace15 [memo]
+  Term16A [memo]
+  Term16B [memo]
+  Replace16 [memo]
+  Term17A [memo]
+  Term17B [memo]
+  Replace17 [memo]
+  Term18A [memo]
+  Term18B [memo]
+  Replace18 [memo]
+  Term19A [memo]
+  Term19B [memo]
+  Replace19 [memo]
+  Term20A [memo]
+  Term20B [memo]
+  Replace20 [memo]
+  Show Standard #1 [memo]
+  Show Standard #2 [memo]
+  Show Standard #3 [memo]
+  Show Standard #4 [memo]
+  Show Standard #5 [memo]
+  Show Standard #6 [memo]
+  Show Standard #7 [memo]
+  Show Standard #8 [memo]
+  Show Standard #9 [memo]
+  Show Standard #10 [memo]
+  Show Standard #11 [memo]
+  Show Standard #12 [memo]
+  Show Standard #13 [memo]
+  Show Standard #14 [memo]
+  Show Standard #15 [memo]
+  Show Standard #16 [memo]
+  Show Standard #17 [memo]
+  -- ROWS: 95
+
+=== TABLE: Tree ===
+  F5ID [text] size:510
+  F5Name [memo]
+  F5BandNo [memo]
+  F4MaleID [memo]
+  F4MaleName [memo]
+  F4MaleBandNo [memo]
+  F4FemaleID [memo]
+  F4FemaleName [memo]
+  F4FemaleBandNo [memo]
+  F3MMID [memo]
+  F3MMName [memo]
+  F3MMBandNo [memo]
+  F3FMID [memo]
+  F3FMName [memo]
+  F3FMBandNo [memo]
+  F3MFID [memo]
+  F3MFName [memo]
+  F3MFBandNo [memo]
+  F3FFID [memo]
+  F3FFName [memo]
+  F3FFBandNo [memo]
+  F2MMMID [memo]
+  F2MMMName [memo]
+  F2MMMBandNo [memo]
+  F2FMMID [memo]
+  F2FMMName [memo]
+  F2FMMBandNo [memo]
+  F2MFMID [memo]
+  F2MFMName [memo]
+  F2MFMBandNo [memo]
+  F2FFMID [memo]
+  F2FFMName [memo]
+  F2FFMBandNo [memo]
+  F2MMFID [memo]
+  F2MMFName [memo]
+  F2MMFBandNo [memo]
+  F2FMFID [memo]
+  F2FMFName [memo]
+  F2FMFBandNo [memo]
+  F2MFFID [memo]
+  F2MFFName [memo]
+  F2MFFBandNo [memo]
+  F2FFFID [memo]
+  F2FFFName [memo]
+  F2FFFBandNo [memo]
+  F1MMMMID [memo]
+  F1MMMMName [memo]
+  F1MMMMBandNo [memo]
+  F1FMMMID [memo]
+  F1FMMMName [memo]
+  F1FMMMBandNo [memo]
+  F1MFMMID [memo]
+  F1MFMMName [memo]
+  F1MFMMBandNo [memo]
+  F1FFMMID [memo]
+  F1FFMMName [memo]
+  F1FFMMBandNo [memo]
+  F1MMFMID [memo]
+  F1MMFMName [memo]
+  F1MMFMBandNo [memo]
+  F1FMFMID [memo]
+  F1FMFMName [memo]
+  F1FMFMBandNo [memo]
+  F1MFFMID [memo]
+  F1MFFMName [memo]
+  F1MFFMBandNo [memo]
+  F1FFFMID [memo]
+  F1FFFMName [memo]
+  F1FFFMBandNo [memo]
+  F1MMMFID [memo]
+  F1MMMFName [memo]
+  F1MMMFBandNo [memo]
+  F1FMMFID [memo]
+  F1FMMFName [memo]
+  F1FMMFBandNo [memo]
+  F1MFMFID [memo]
+  F1MFMFName [memo]
+  F1MFMFBandNo [memo]
+  F1FFMFID [memo]
+  F1FFMFName [memo]
+  F1FFMFBandNo [memo]
+  F1MMFFID [memo]
+  F1MMFFName [memo]
+  F1MMFFBandNo [memo]
+  F1FMFFID [memo]
+  F1FMFFName [memo]
+  F1FMFFBandNo [memo]
+  F1MFFFID [memo]
+  F1MFFFName [memo]
+  F1MFFFBandNo [memo]
+  F1FFFFID [memo]
+  F1FFFFName [memo]
+  F1FFFFBandNo [memo]
+  F5Sex [memo]
+  F5Geno [memo]
+  F4MaleGeno [memo]
+  F4FemaleGeno [memo]
+  F3MMGeno [memo]
+  F3FMGeno [memo]
+  F3MFGeno [memo]
+  F3FFGeno [memo]
+  F2MMMGeno [memo]
+  F2FMMGeno [memo]
+  F2MFMGeno [memo]
+  F2FFMGeno [memo]
+  F2MMFGeno [memo]
+  F2FMFGeno [memo]
+  F2MFFGeno [memo]
+  F2FFFGeno [memo]
+  F1MMMMGeno [memo]
+  F1FMMMGeno [memo]
+  F1MFMMGeno [memo]
+  F1FFMMGeno [memo]
+  F1MMFMGeno [memo]
+  F1FMFMGeno [memo]
+  F1MFFMGeno [memo]
+  F1FFFMGeno [memo]
+  F1MMMFGeno [memo]
+  F1FMMFGeno [memo]
+  F1MFMFGeno [memo]
+  F1FFMFGeno [memo]
+  F1MMFFGeno [memo]
+  F1FMFFGeno [memo]
+  F1MFFFGeno [memo]
+  F1FFFFGeno [memo]
+  -- ROWS: 0
+
+=== TABLE: WeightExpected ===
+  Select [text] size:100
+  Index [long] size:4
+  Species [text] size:200
+  Day [long] size:4
+  Expected Weight [double] size:8
+  Adult Upper Weight [double] size:8
+  Adult Lower Weight [double] size:8
+  Units [text] size:100
+  ToNumber [double] size:8
+  -- ROWS: 24
+
+=== TABLE: WeightResults ===
+  Select [text] size:100
+  Index [long] size:4
+  WeightExpected Index [long] size:4
+  Unique ID [text] size:60
+  Date [datetime] size:8
+  Day [long] size:4
+  Weight [double] size:8
+  Expected Weight [double] size:8
+  6-7am [double] size:8
+  7-8am [double] size:8
+  8-9am [double] size:8
+  9-10am [double] size:8
+  10-11am [double] size:8
+  11-12am [double] size:8
+  12-1pm [double] size:8
+  1-2pm [double] size:8
+  2-3pm [double] size:8
+  3-4pm [double] size:8
+  4-5pm [double] size:8
+  5-6pm [double] size:8
+  6-7pm [double] size:8
+  7-8pm [double] size:8
+  8-9pm [double] size:8
+  9-10pm [double] size:8
+  10-11pm [double] size:8
+  11-12pm [double] size:8
+  12-1am [double] size:8
+  Total [double] size:8
+  Comments [memo]
+  Completed [boolean]
+  ToNumber [double] size:8
+  -- ROWS: 145
+
+=== TABLE: BirdCare ===
+  Select [text] size:100
+  Index [long] size:4
+  Task ID [text] size:60
+  Cage/Bird ID [text] size:100
+  Periodicity [text] size:30
+  Task Description [text] size:400
+  Estimated Hours [text] size:20
+  Actual Hours [text] size:20
+  Last Completed [datetime] size:8
+  Next Date [datetime] size:8
+  Status [text] size:70
+  Comments [memo]
+  Reference [memo]
+  Materials and Parts [memo]
+  Address Type [text] size:100
+  First Name [text] size:100
+  MI [text] size:2
+  Last Name [text] size:100
+  Business Name [text] size:200
+  Street [text] size:100
+  City [text] size:100
+  State [text] size:40
+  Zip [text] size:40
+  Phone [text] size:40
+  Fax [text] size:40
+  e-mail [text] size:120
+  Schedule Window [text] size:40
+  ToNumber [long] size:4
+  -- ROWS: 0
+
+=== TABLE: BreedingPairs ===
+  Select [text] size:100
+  Index [long] size:4
+  Clutch Number [text] size:40
+  Species [text] size:100
+  Male Unique ID [text] size:60
+  Male Name [text] size:34
+  Male Band No [text] size:40
+  Male Genotype [memo]
+  Male Phenotype [text] size:200
+  Female Unique ID [text] size:60
+  Female Name [text] size:34
+  Female Band No [text] size:40
+  Female Genotype [memo]
+  Female Phenotype [text] size:200
+  Cage Number [text] size:18
+  Date Set-up [datetime] size:8
+  Comments [memo]
+  Nest Box [text] size:20
+  Breeding Status [text] size:100
+  Number of Eggs [long] size:4
+  X1 [text] size:10
+  X2 [text] size:10
+  X3 [text] size:10
+  X4 [text] size:10
+  X5 [text] size:10
+  X6 [text] size:10
+  X7 [text] size:10
+  X8 [text] size:10
+  X9 [text] size:10
+  X10 [text] size:10
+  Species Number [text] size:20
+  Colors [memo]
+  Incubation Date [datetime] size:8
+  ToNumber [long] size:4
+  -- ROWS: 3
+
+=== TABLE: ContactsArchive ===
+  Select [text] size:100
+  Index [long] size:4
+  Full Name [text] size:240
+  Last Name [text] size:100
+  First Name [text] size:100
+  MI [text] size:2
+  Home Address [text] size:100
+  Home City [text] size:100
+  Home State [text] size:40
+  Home Zip [text] size:40
+  Home Phone [text] size:40
+  Home FAX [text] size:40
+  Home Mobile Phone [text] size:40
+  Home e-mail [text] size:120
+  Home Web [text] size:200
+  Business Name [text] size:200
+  Business Address [text] size:100
+  Business City [text] size:100
+  Business State [text] size:40
+  Business Zip [text] size:40
+  Business Phone [text] size:40
+  Business FAX [text] size:40
+  Business Mobile Phone [text] size:40
+  Business e-mail [text] size:120
+  Business Web [text] size:200
+  Comments [memo]
+  Association [text] size:60
+  ToNumber [long] size:4
+  -- ROWS: 0
+
+=== TABLE: Internet ===
+  Select [text] size:100
+  Index [long] size:4
+  Internet Site [text] size:200
+  Title [text] size:200
+  Contents [text] size:200
+  Page1 Address [text] size:200
+  Page1 Information [text] size:200
+  Page2 Address [text] size:200
+  Page2 Information [text] size:200
+  Page3 Address [text] size:200
+  Page3 Information [text] size:200
+  Page4 Address [text] size:200
+  Page4 Information [text] size:200
+  Page5 Address [text] size:200
+  Page5 Information [text] size:200
+  Page6 Address [text] size:200
+  Page6 Information [text] size:200
+  e-mail [text] size:120
+  ToNumber [long] size:4
+  -- ROWS: 0
+
+=== TABLE: InvoicesArchive ===
+  Select [text] size:100
+  Index [long] size:4
+  Invoice Number [text] size:100
+  Invoice Date [datetime] size:8
+  First Name [text] size:100
+  MI [text] size:2
+  Last Name [text] size:100
+  Business Name [text] size:200
+  Type Address [text] size:100
+  Street [text] size:100
+  City [text] size:100
+  State [text] size:40
+  Zip [text] size:40
+  Phone [text] size:40
+  Fax [text] size:40
+  e-mail [text] size:120
+  SubTotal [double] size:8
+  Shipping and Handling [double] size:8
+  Tax Rate [double] size:8
+  Tax [double] size:8
+  Total [double] size:8
+  Payment [double] size:8
+  Balance [double] size:8
+  Payment Method [text] size:100
+  CC Name [text] size:100
+  CC Type [text] size:100
+  CC Number [text] size:100
+  CC Exp Date [text] size:100
+  Comments [memo]
+  ToNumber [long] size:4
+  -- ROWS: 0
+
+=== TABLE: References ===
+  Select [text] size:100
+  Index [long] size:4
+  Title [text] size:200
+  Author [text] size:200
+  Topic [text] size:200
+  Magazine Name [text] size:200
+  Magazine Issue [datetime] size:8
+  Magazine Pages [text] size:100
+  Publication Name [text] size:200
+  Publication Issue [datetime] size:8
+  Publication Pages [text] size:100
+  Text Book Name [text] size:200
+  Text Book Edition [text] size:100
+  Text Book Pages [text] size:100
+  Comments [memo]
+  File Name [memo]
+  ToNumber [long] size:4
+  -- ROWS: 0
+
+=== TABLE: ShowAwardsArchive ===
+  Select [text] size:100
+  Index [long] size:4
+  Species [text] size:100
+  Unique ID [text] size:60
+  Name [text] size:34
+  Band No [text] size:40
+  Color [text] size:200
+  Sex [text] size:20
+  Division [text] size:100
+  Section [text] size:100
+  Class [text] size:100
+  Placed [text] size:100
+  Points [long] size:4
+  Judge Name [text] size:100
+  Date [datetime] size:8
+  Club Name [text] size:200
+  Show Location [text] size:200
+  Comments [memo]
+  Rating #1 [text] size:100
+  Rating #2 [text] size:100
+  Rating #3 [text] size:100
+  Rating #4 [text] size:100
+  Rating #5 [text] size:100
+  Rating #6 [text] size:100
+  Rating #7 [text] size:100
+  Rating #8 [text] size:100
+  Rating #9 [text] size:100
+  Rating #10 [text] size:100
+  Rating #11 [text] size:100
+  Rating #12 [text] size:100
+  Rating #13 [text] size:100
+  Rating #14 [text] size:100
+  Rating #15 [text] size:100
+  Rating #16 [text] size:100
+  Rating #17 [text] size:100
+  ToNumber [long] size:4
+  -- ROWS: 0

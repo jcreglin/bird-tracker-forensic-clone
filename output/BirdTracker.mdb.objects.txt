@@ -1,0 +1,492 @@
+ADM Pied
+Abysinnian Lovebird
+Access
+Adelaide Rosella
+African Grey Parrot
+Agate
+Air Sac Mites
+Albinistic
+Albino
+Alexandrine Parrot
+Applegreen
+Aqua (Dutch Blue)
+Aqua (Dutch Blue)Turquoise (WF Blue)
+Aqua (Parblue)
+Arial
+Ascardia gallii
+Ashen Fallow (Isabel)
+Ashen Fallow (silver)
+AutomatiLon
+Autosomal Ino
+Band Number
+Band Number Label
+Band_Number
+Band_Number_Label
+Beak
+Beak Fractures
+BirdTrac
+Black Head
+Black-capped Conure
+Black-cheeked Lovebird
+Black-eyed Clear
+Black-eyed Yellow
+Blackbreast
+Blackcheek
+Blackeyed Clear (Pied)
+Blackface
+Blackfront
+Bleeding from injury
+Blond
+Blue
+Blue (Whiteface)
+Blue Body
+Blue Mutant 1
+Blue Mutant 2
+Blue Mutant 2Blue Mutant 1
+Blue and Gold Macaw
+Blue-bonnet Parrot
+Blue-fronted Amazon
+Blue-winged Parrot
+Blue-winged Parrotlet
+Body
+Bone Fractures
+Bordetella avium (Lock Beak)F
+Bourke
+Bronze Fallow
+Bronze Fallow (Creme)
+Bronze Fallow (German)
+Bronze Fallow (Golden)
+Bronze Fallow (Pink)
+Brown
+Brown (Dark Fawn)
+Brownwing (Australian)
+Budgerigar
+Budgerigar Short Tail DiseaseP
+Burns
+Cage Number
+Cage Number Label
+Cage_Number
+Cage_Number_Label
+Candidiasis
+Capillaria contorta (Crop Worm)
+Cere
+Cestodes (tapeworm)
+Chestnut Flanked White
+Chlamydiosis (Psittacosis)L
+Cinnamon
+Cinnamon (Isabel)
+Clearbody
+Clearwing
+Cloncurry Parrot
+Cobalt
+Coccidiosis
+Cockatiel
+Colds
+Color
+Color & Markings
+Colored Canary
+Condition
+Conformation
+Continental CFW
+Creamface
+Crest
+Crested
+Crimson Rosella
+Crimson-winged Parrot
+Crop Impaction7
+DQrogram 
+Dark Factor
+Dark Factor (Jade)
+Dark Factor (Olive)
+Dark Green
+Dark Wing Modifier
+Depluming Scabies MiteS
+Deportment
+Depth
+Detail
+Dilute
+Dilute (Cinnamon)
+Dilute (Pastel)
+Dilute (Silver)
+Dilute (Suffused)
+Dilute (Yellow)
+Dilute 1 (Am Yellow)
+Dilute 1 (Pastel Silv)
+Dilute 2 (Japn Yellow)
+Dilute 2 (Spgl Silver)
+Dilute Mutant 1
+Dilute Mutant 2
+Dilute Mutant 3
+Dispharynx nasuta (gizzard worm)
+Dominant Dilute
+Dominant Dilute (Silv)
+Dominant Pied
+Dominant Silver
+Dominant White
+Dominant Yellowface
+Double Yellow-headed Amazon
+Dun Fallow
+Dun Fallow (English)
+Dun Fallow (Isabel 1)
+Dun Fallow (Purple)
+Dusky-headed Conure
+E6EXT
+Eastern Rosella
+Eclectus Parrot
+Edged (Spangle)
+Egg Binding
+Egg Shell Puncture
+Elegant Parrot
+Emerald (Olive)
+Eumo
+Eye Disorder
+Eyes
+Faded
+Faded (Dilute)
+Faded (Isabel)
+Faded (Pastel)
+Fallow
+Fallow (Isabel 2)
+Fawn
+Fawn (Isabel)
+Feather Condition
+Feather Cysts
+Feather Hemorrahage
+Feather Quality
+Feather Type
+Feet
+Feet and Legs
+Festive Amazon
+Fischer
+FlockMembers
+FlockMembers_Unique_ID
+FlockMembers_Unique_ID_Label
+Florida Fancy
+FormFooter
+FormHeader
+Frosty
+Full Body Color Greywing
+GISh
+Galah
+Gastrointestinal Tract DiseaseK
+Giardiasis
+Goiter (thyroid dysplasia)
+Golden
+Golden-crowned Conure
+Gouldian Finch
+Green
+Green-cheeked Conure
+Green-rumped Parrotlet
+Grey
+Greycheek
+Greygreen
+Greywing
+GreywingClearwing
+Grizzle
+Head
+Head & Body
+Heterakis gallinarum(
+Hooded Parrot
+ID Label
+ID_Label
+Indian Ringnecked Parrot
+Intensive
+InvoiceItems
+InvoiceItemsArchive
+Invoices
+InvoicesArchive
+Isabel
+Ivory
+JLvkYbbYJb
+JMMdobmk
+JMQkkqLJOJmJ
+JSiYMJb
+Java Finch
+JyQ)
+Khaki (Misty)
+Khaki (Olive)
+King Parrot
+LJiMdOQ
+LVAL
+LVAL6
+LVALM
+LVALh
+LVALh2
+LYiOMJiQ
+Laceration
+LdJiOYbU
+Legs & Feet
+Legs/Feet
+LiQQOYbUfJYik
+LiQQOYbUfJYikJiMWYqQ
+Lightback
+Lilac Breast
+Lilac-crowned Amazon
+Lime
+Lime (Au Cinnamon)
+Lime (Fallow)
+Lime (Isabel)
+Lime (Yellow)
+Lineolated Parrot
+Lipochrome Color
+LoOUQiYUJi
+Lutino
+Lutino (Yellow)
+MICR
+MJbJiv
+MS Sans Serif
+Mallee Ringnecked Parrot
+Markings
+Maroon-bellied Conure
+Mask/Spots
+Masked Lovebird
+Mauve
+MdbmJMmk
+MdbmJMmkJiMWYqQ
+MdboiQ
+Mealy Amazon
+Melanin Color
+Melanistic
+Melanistic (Black)
+Melanistic (Blackface)
+Misty
+Modifier
+Mottle
+Moustache Parrot
+Mulga Parrot
+Musk Lorikeet
+NSL Lime (Yellow)
+NSL Lutino
+Nanday Conure
+Neck
+Newcastle disease
+Normal
+Normal 
+Normal Green
+Normal GreenO
+Normal GreenR
+Normal Grey
+Normal_
+Normale
+Normalf
+Normalw
+Nyasa Lovebird
+OJmJJMMQkkfJUQk
+OJmJLJkQk
+OWC10LP
+OYiOJmJ
+Object L
+OdqQ
+Olive
+Onyx
+Opal
+Opaline
+Opaline (Pearl)
+Opaline (Red)
+Opaline (Rose)
+Opaline (Rose-headed)
+Opaline (Yellowsided)
+Orange-winged Amazon
+Orangebreast
+Orangeface
+Overall Condition_
+Overall Conformation
+Oviduct Prolapse
+Pacheco
+Pacific Parrotlet
+Painted Conure
+Pale Fallow
+Pale-headed
+Pale-headed Rosella
+Pantagonian Conure
+Par-ino (Clearbody)
+Parblue
+Parblue (Pastelface)
+Parblue 2 (Goldenface)
+Pastel
+Peachfaced Lovebird
+Peachfaced Lovebird&
+Penguin
+Pied
+Pied (Australian)
+Pied (Dutch)
+Plain Parakeet
+Platinum
+Plum-headed Parrot
+Poor Fertilitye
+Port Lincoln Parrot
+Presentation
+Princess Parrot
+Proportions & Shape
+Purple-crowned Lorikeet
+QJkmQib
+Quaker Parrot
+QufQbOYmoiQk
+QufQbOYmoiQkJiMWYqQ
+ROGRAM F
+RVis
+Rainbow Lorikeet
+Recessive Grey
+Recessive Pied
+Recessive White
+Red Mite
+Red-bellied Parrot
+Red-collared Lorikeet
+Red-fronted Kakariki
+Red-lored Amazon
+Red-rumped Parrot
+Regent Parrot
+Rickets/Osteomalacia
+Ringneck Dove
+Rock Parrot
+Rosy
+SQkmYqQ
+SYbMW
+Saddleback
+Satinette
+Scaly Face/Scaly Leg Disease
+Scaly-breasted Lorikeet
+Scarlet Macaw
+Scarlet-chested Parrot
+Seagreen (Parblue)
+Senegal Parrot
+Sex Label
+Sex_Label
+Sharp-tailed Conure
+Silky
+Silver
+Silver (Opal)
+Size
+Slate
+Slaty-headed Parrot
+Spangle
+SpecieTerms
+Species
+Species Label
+Species_Label
+Spectacled Parrot
+Spiroptera incerta
+Split
+Staging
+Standard Jet DB
+Stella
+Sun Conure
+Superb Parrot
+Swift Parrot
+Syngamus trachea
+Table/Query
+Tail
+Tangerine
+Test
+Test Query
+Test1
+Test1 Label
+Test1_Label
+Test2
+Test2 Label
+Test2_Label
+Test_Unique_ID
+Test_Unique_ID_Label
+Topaz
+Toxoplasmosis
+Tufted
+Turquoise (Parblue)
+Turquoise (WF Blue)
+Turquoise Parrot
+Type Canary
+UiQv
+Ustdole
+VBA6
+VBIDEA
+Violet
+WddOQO
+Western Rosella
+White
+White Breast
+White-crowned Pionus
+White-fronted Amazon
+Win16
+Win32
+Wing & Tail
+Wings
+YbMoLJmYdb
+YbMoLJmYdbJiMWYqQ
+YbOYJb
+YbmQibQm
+YbmQibQmJiMWYqQ
+YbqdYMQk
+YbqdYMQkJiMWYqQ
+Yellow
+Yellow Body
+Yellow Head
+Yellow Rosella
+Yellow-bill
+Yellow-fronted Kakariki
+Yellow-headed
+Yellow-naped Amazon
+Yellow-tailed Black Cockatoo
+Yellowface
+Zebra Finch
+bJbOJv
+bvJkJ
+c for Ap
+dSSkfiYbUiQMdiOk
+dSSkfiYbUiQMdiOkJiMWYqQ
+dfmYdbk
+diJbUQsYbUQO
+diOQik
+dil1
+dil2
+fJMYSYM
+fJYbmQO
+fJbmJUdbYJb
+fJiidm
+fQJMWSJMQO
+fYMmoiQk
+fYMmoiQkJiMWYqQ
+fYdbok
+fdim
+fiYbMQkk
+fice XP 
+fidOoMmk
+fidfOJmJ
+hoQiv
+iJYbLds
+iQOSidbmQO
+iQSQiQbMQk
+iQSQiQbMQkJiMWYqQ
+iQUQbm
+iQfdimk
+ibrary
+icrosoft
+iddm
+idomYbQk
+inol
+kMiJmMW
+kMiYfmk
+kQiqYMQk
+kWdsJsJiOk
+kWdsJsJiOkJiMWYqQ
+kfQMYQk
+kofQiL
+ksYSm
+lity 
+mQkm
+miQQ
+moihodYkQ
+mvfQ
+mvfQYbSd
+okQiOQSYbQO
+plic
+s Lory
+s Lovebird
+s Parrot
+s disease
+sQYUWmQufQMmQO
+sQkmQib
+sWYmQMidsbQO
+sWYmQSidbmQO
+stdole
+ual Basi
+xQLiJ
+xtensibi

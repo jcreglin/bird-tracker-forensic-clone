@@ -1,0 +1,266 @@
+[
+  {
+    "Select": null,
+    "Index": 5,
+    "Ailment": "Egg Shell Puncture",
+    "Description": "Symptoms:  minor egg shell puncture\r\n\r\nDescription:  This situation may have been caused by a long or mis-shaped claw on one of the parents.\r\n\r\nTreatment:  Patch the puncture with nail varnish and return to nest."
+  },
+  {
+    "Select": null,
+    "Index": 7,
+    "Ailment": "Feather Picking",
+    "Description": "Symptoms:  feather loss\r\n\r\nDescription:  Feather picking can be caused by infection (bacteria, viruses, fungi, parasites), boredom, habit, nutritional deficiency, sexual fustration, lack of sleep due to household lights being left on, contact with strangers, dogs and cats.\r\n\r\nChewing and self-mutilation of feathers can be distinguished from normal grooming in that chewed feathers show the ramus of the feather split longitudinally in an irregular, ragged fashion.  In addition, these mutilated feathers are confined to an area where the bird can reach with its beak.\r\n\r\nTreatment: If the bloody tip of the feather is being eaten then improve the bird's diet.  A mixture of one-half Listerine and one-half water sprayed onto affected feather area may correct habit picking.  If boredom is suspected then stimulate the bird with toys and radio/television.\r\nOther treatments include adding 2% salt to the diet for a few days.  Daily misting with 1 ml chlorhexidine/pt (600 ml) water or 1 ml Nolvason/qt (1200 ml) water may help treat skin infection and eliminate feather mutilation.  Spraying with a fine mist promotes feather maintenance and stimulates preening.  Providing 8 hours light and 16 hours darkness for 3-4 weeks gives a chance for adequate rest and recovery from stress.  The photoperiod is then reversed for the next 3-4 weeks."
+  },
+  {
+    "Select": null,
+    "Index": 8,
+    "Ailment": "Feather Cysts",
+    "Description": "Symptoms:  feathers ragged\r\n\r\nDescription:  Feather cysts appear to have arisen from the selective breeding of bird's with soft curled or tufted feathers.  The cysts develops when the young growing feather becomes curled over in its follicle so that the feather sheath fails to errupt.\r\n\r\nTreatment: Manually express the young feather or seek veterinary help in destroying the affected feather follicles."
+  },
+  {
+    "Select": null,
+    "Index": 9,
+    "Ailment": "Laceration",
+    "Description": "Symptoms:  Abrasion, Laceration\r\n\r\nTreatment:  Small skin lacerations can be cleaned and treated with EDP or antibiotic powders such as Tricin or Terramycin.  "
+  },
+  {
+    "Select": null,
+    "Index": 10,
+    "Ailment": "Feather Hemorrahage",
+    "Description": "Symptoms:  blood feather\r\n\r\nDescription:  A feather hemorrahage is caused by trama to an actively growing feather resulting in severe hemorrahaging inside the feather follicle.  This condition will often result in death to the feather.  The dead feather will not molt normally.\r\n\r\nTreatment:  Grasp the blood feather with pliers or artery forceps and remove it from the follicle in the direction in which it is growing.  Maintain firm pressure with your fingers on the empty feather follicle until bleeding stops (approximately 3 minutes)."
+  },
+  {
+    "Select": null,
+    "Index": 11,
+    "Ailment": "Burns",
+    "Description": "Symptoms:  burns\r\n\r\nTreatment: Burns caused by heat should be treated with cold water or ice for 10 - 15 minutes.  Ensure the rest of the bird's body stays warm so that shock does not set in.  Dry the area by dabbing gently to prevent skin damage.  If the burn is serious then seek veterinary help.\r\n\r\nLotagen or vitamin A/vitamin E creams may be applied every 8 hours.  Burnt area needs to be  protected from feces and self-mutilation possibly by bandaging.  Antibiotics and intramuscular administration of fluids may be required."
+  },
+  {
+    "Select": null,
+    "Index": 12,
+    "Ailment": "Psittacine Beak and Feather Dystrophy (PBFD)",
+    "Description": "Symptoms:  abnormal molts, feathers dystrophic, beak dystrophic, and/or claws dystrophic\r\n\r\nDescription:  Psittacine Beak and Feather Dystrophy (PBFD) may occur as an acute disease with loss of all actively growing feathers over a few days, followed by death or partial or complete recovery.  It may also appear as a chronic, progressive disease characterized by repeated replacement of feathers and quills by deformed, twisted, dystrophic quills that fail to mature and are shed prematurely, with death resulting from secondary causes.\r\n\r\nTreatment:  There is currently no reliable cure for this disorder."
+  },
+  {
+    "Select": null,
+    "Index": 13,
+    "Ailment": "Budgerigar Short Tail Disease",
+    "Description": "Symptoms:  feathers deformed (short and twisted)\r\n\r\nDescription:  This condition is believed to be caused by a viral infection.  This disease commonly affects the feather follicles near the preen gland and the tail of Budgerigars, causing the feathers to grow short, twisted, and otherwise deformed.  As the disease progresses, multiple feather quills will appear in a single feather follicle.  Eventually, the disease will slowly spread to other parts of the bird's body.  The disease appears to be contagious between young birds. \r\n\r\nTreatment:  There is currently no effective treatment."
+  },
+  {
+    "Select": null,
+    "Index": 14,
+    "Ailment": "Air Sac Mites",
+    "Description": "Symptoms: difficulty breathing, coughing, sneezing, clicking sounds, nasal discharge, loss of voice, death\r\n\r\nDescription:  Air sac mites can be found in small passerines (canaries and finches).  There are some cases where small psittacine have been affected.  The air sac mite attacks the lungs, body cavity and kidneys.\r\nThe mite can be transmitted to other birds through contact, drinking water, food and from adult birds feeding young.\r\n\r\nTreatment:  The infected birds are placed in an enclosed area which is dusted with 4% malathion powder for at least 5 minutes.  Repeat this treatment weekly for 4 - 6 weeks.  The recommended treatment for finches (Fringillidae and Estrildidae) is a spot-on treatment in the dorsal shoulder area, using a 2% solution of trichlorphon-1,2-propylenglykol (40 - 70 mg/kg body weight) on the first, fifth and ninth days.  Other treatments may be required if the bird is debilitated or harboring a secondary infection.  Other methods to control the air sac mite include treating seed with carbaryl on a weekly basis for 3 weeks or hanging dichlorvos pest strips near the bird cage.  The pest strips are toxic and should be kept out of the reach of the birds.\r\n\r\n"
+  },
+  {
+    "Select": null,
+    "Index": 15,
+    "Ailment": "Scaly Face/Scaly Leg Disease",
+    "Description": "Symptoms:  beak deformity, encrustation of the cere, nasal obstruction, lameness of affected legs and feet\r\n\r\nDescription:  Scaly face/scaly leg disease starts from the beak and spreads to other areas of the head and body.  \r\n\r\nTreatment:  There are several methods for treating this disease.  Dichlorvos pest strips placed around a cage are highly effective in mild cases.  The pest strip should be out of the reach of the birds since they are toxic.  Liquid paraffin, petroleum jelly, crotamiton, and mesulphan work well at penetrating and dispersing infected tissue when extensive lessions are present; repeated treatment may be required to rid the disease.  Improving the diet with greens rich in vitamin A as well as vitamin and mineral supplements will help in treating the disease.  Treatment should continue for three consecutive days and when necessary repeated in 1 week.  Beak deformities must be trimmed frequently to allow the bird to eat.  Aerosol treatment in the heavily feathered areas of the bird should be performed using a nebulizing apparatus and a mixture of 20 cc Domoso, 20 cc sterile water, 1 cc Tylan and 4 cc malathion (95% solution)."
+  },
+  {
+    "Select": null,
+    "Index": 16,
+    "Ailment": "Depluming Scabies Mite",
+    "Description": "Symptoms:  feather loss, encrustation, scab formation\r\n\r\nDescription:  The depluming scabies mite commonly affects parrots, especially macaws.  Infestation is heaviest during the warmer months of the year.\r\n\r\nTreatment:  Warm soapy water can be used to remove encrustations, followed by topical application of nitrofurazone on the scabby areas (for secondary infections) and application of rotenone or pyrethrin powder.  No treatment is entirely effective because the mites often inhabit the feather follicle.  Experimental work using the insecticide Ivermectin has produced promising results."
+  },
+  {
+    "Select": null,
+    "Index": 17,
+    "Ailment": "Red Mite",
+    "Description": "Symptoms:  anemia\r\n\r\nDescription:  The red mite ia a very resistant parasite that frequently affects canaries, finches and other small passerines.  The mite will feed at night and then hide during the day in cracks and cage corners.  If infestation is suspected and parasites cannot be found, the cage can be covered with a white cloth overnight and examined for mites the following morning.  The mites will appear as dark red or black moving spots across the white cloth.\r\n\r\nTreatment:  The use of dichlorvos pest strips will reduce the severity of an infestation.  The pest strips are toxic and should be out of the reach of the birds.  The cage must be cleaned with 5% hot washing soda, the perches burned, and acaricide (malathion, lindane, rotenone) applied to all parts of the cage.  It is also recommended that the cage be cleaned with a water temperature higher than 20 degrees centigrade after 5 days, a temperature of 15 - 20 degrees after 7 days and a temperature lower than 12 degrees after 20 days. "
+  },
+  {
+    "Select": null,
+    "Index": 18,
+    "Ailment": "Rickets/Osteomalacia",
+    "Description": "Symptoms:  softening of the vertebrae, claws and sternum; rib, spinal and leg bone deformities; overall lack of growth\r\n\r\nDescription:  Rickets is a disease of the young growing bird (the same condition in adult birds is refered to as Osteomalacia) .  The three causes of rickets are: deficiency of dietary calcium, deficiency of vitamin D3, and a severely unbalanced calcium-phosphorus ratio.\r\n\r\nTreatment:  If severely affected the bird should be euthanized.  Otherwise, treat the affected bird with calcium and vitamin D3 supplements.  For vitamin D3, cod-liver oil can be placed on seeds, vitamin D added daily to the drinking water, or better yet an oral administration or subcutaneous injection of 500 IU vitamin D3/30 g body weight given once.  For calcium, calcium lactate or gluconate can be given orally, but like vitamin D3, an injection does best.  Calcium gluconate (with or without magnesium or phosphorus) in a 20% or 40% solution (as used for injecting cattle with milk fever) can be given.  A dilution of 1 part to 10 or 20 in the drinking water or an injection of a 10-20% solution under the skin of the neck is recommended.\r\nTreatment must be completed by improvement in the diet, for example, adding cuttlebone, oyster shell grit, fish, and cooked vegetables."
+  },
+  {
+    "Select": null,
+    "Index": 19,
+    "Ailment": "Goiter (thyroid dysplasia)",
+    "Description": "Symptoms:  lethargy, dry skin, feathers ragged, increased body weight, constipation with small droppings, difficulty breathing with squeaking noises, slow crop emptying\r\n\r\nDescription:  Goiter (thyroid dysplasia) can occur as a result of hypothyroidism caused by an iodine deficiency. A blood thyroxin evaluation should be performed to see if a thyroid disorder exists.\r\n\r\nTreatment:  Goiter can be treated successfully using either iodine or levothyroxine.  Iodine can be given by injection to obtain rapid improvement or orally for mild cases or preventive medicine.  Daily injections of 20% sodium iodide, 0.01 ml in chronic and 0.02 - 0.03 ml in acute conditions is recommended.  Marked improvement can be seen in 3 days.  For oral therapy, add one drop dilute Lugol's solution (2 parts Lugol's solution to 28 parts distilled water) to fresh drinking water.  To prevent reoccurence of the disease, the diet may be supplemented with iodine, finely ground oyster shell grit, or cod-liver oil."
+  },
+  {
+    "Select": null,
+    "Index": 20,
+    "Ailment": "Gastrointestinal Tract Disease",
+    "Description": "Symptoms:  oral discharge/salivation, vomiting/regurgitation, loose feces/dysentery, undigested seed in feces, white colored feces\r\n\r\nDescription:  Gastorintestinal tract disease can be brought about by a variety of pathogens.  \r\n\r\nTreatment:  Cultures should be taken to isolate the cause and appropriate treatment administered."
+  },
+  {
+    "Select": null,
+    "Index": 21,
+    "Ailment": "Crop Impaction",
+    "Description": "Symptoms:  unproductive regurgitation\r\n\r\nDescription:  Crop impaction can occur if the bird ingests fibrous material such as cloth.  Feeding tubes are often swallowed by overenthusiastic young birds.  \r\n\r\nTreatment:  Administer 2 drops of paraffin oil orally to the bird and gently message the crop to assist in movement of the impacted mass.\r\nIf the obstruction does not move, then surgery is required.\r\nA swallowed feeding tube can be threaded back out through the mouth, preferably under general anesthetic.  Aspiration of refluxed crop contents can cause death."
+  },
+  {
+    "Select": null,
+    "Index": 22,
+    "Ailment": "Crop Rupture",
+    "Description": "Symptoms:  crop ruptured\r\n\r\nTreatment:  A crop rupture whether by environmental factors or by feeding tube should be treated surgically.  Immobilizing the bird with a general anesthetic enables the practitioner to debride the wound, separate the skin and esophageal layers, and suture separately."
+  },
+  {
+    "Select": null,
+    "Index": 23,
+    "Ailment": "Egg Binding",
+    "Description": "Symptoms:  abdominal distension, intermittent bouts of straining, abnormal posture, partial paralysis, weakness\r\n\r\nDescription:  Egg binding occurs when the vagina is obstructed with a fully formed egg.  This condition may be due to obesity, oversized eggs, low blood calcium, poor muscle tone, nervousness, variations in temperature and lack of suitable nesting place.  If the condition is not treated it can rapidly progress to oviduct and/or cloacal prolapse.\r\n\r\nTreatment:  If the egg binding is very recent then placing the bird in a warm cage (80 - 85 degress F) and placing a few drops of slightly warmed mineral oil or olive oil in the vent will often facilitate egg laying within 3 hours.  In stubborn casis, slight pressure above the egg may assist, but extreme care must be taken to not break the egg.\r\nIf the egg is accessible in the vagina, the contents can be removed with a hypodermic syringe and needle.  The eggshell will need to be removed in pieces.  If the egg is further up the oviduct, then the egg can only be removed via a laparotomy.\r\nInjection of egg-bound Budgerigars with calcium borogluconate has been associated with rapid expulsion of egg."
+  },
+  {
+    "Select": null,
+    "Index": 24,
+    "Ailment": "Oviduct Prolapse",
+    "Description": "Symptoms:  vagina prolapsed through the vent, dangling egg\r\n\r\nDescription:  Oviduct prolapse occurs when a portion of the oviduct is expelled along with the egg.  The egg dangles from the vent and is covered by a thin membrane with prominant blood vessels.\r\n\r\nTreatment:  Do not touch the membrane with dry fingers, cotton or instruments.  Anything that touches the membrane should be moistened with a mild, slightly warmed saline solution.  The opening of the membrane must be stretched enough to allow the egg to expell.  In extreme cases, the egg can be broken and carefully removed in pieces so as not to scratch or damage the membrane.  After removal of the egg, the membrane should be placed back up the vent with use of a warm, wet, blunt eye-dropper.  The membrane should contract into its proper position once returned to the vent.  If not, surgery will be required to correct the condition."
+  },
+  {
+    "Select": null,
+    "Index": 25,
+    "Ailment": "Poor Fertility",
+    "Description": "Symptoms:  no egg production\r\n\r\nSome factors to consider when dealing with an infertile pair of birds are as follows:\r\n1.)  The ovary may be non-functional because the bird is really a male, too old, too young or ovary is diseased.\r\n2.)  The nest is unsuitable.\r\n3.)  The paired birds are incompatible.\r\n4.)  Not the proper season.\r\n5.)  Dietary problems.\r\n6.)  Stressful environment.\r\n7.)  Perches unsuitable for copulation.\r\n8.)  Males nails are too sharp for the female to allow copulation.\r\n9.)  Infertility\r\n\r\nClipping the feathers around the female's vent can in some cases improve the copulation process."
+  },
+  {
+    "Select": null,
+    "Index": 26,
+    "Ailment": "Candidiasis",
+    "Description": "Symptoms:  unthriftiness, listlessness, beak deformity\r\n\r\nDescription:  Candidiasis is also known as moniliasis, oidiomycosis, crop mycosis, sour crop, thrush, muguet, soor and levurosis.  The disease is commonly contracted by ingestion of the Candida albicans yeast from feed and water.  Young birds tend to be more susceptible to this disease.  The disease will initially create lesions in the mouth.  These lesions will hamper the bird's ability to swallow and breath normally.  If the disease continues to progress, it may lead to destruction of the tongue and eventual death of the bird due to starvation.\r\n\r\nTreatment:  The disease can be effectively treated with nystatin at 10,000 IU/kg body weight twice a day in the feed or drinking water.  Along with this treatment, the bird should be provided adequate quantity of vitamins A and B and the carbohydrate level of the feed should be reduced.  Amphotericin B lotion can be used to treat feather infections.  Amphotericin B at 1 mg/day orally, griseofulvin at 125 mg/kg body weight orally once a day, and 5-fluorocystosine at 100 mg/kg body weight orally twice a day are other effective treatments."
+  },
+  {
+    "Select": null,
+    "Index": 27,
+    "Ailment": "Pacheco´s disease",
+    "Description": "Symptoms:  acute death, lethargy, regurgitation, diarrhea with distinctive orange coloration, increased thurst\r\n\r\nDescription:  Pacheco's disease is a herpesvirus infection.  This disease is transmitted by contact, aerosol transmission and droppings.  Signs of the disease will vary among species.  The smaller psittacines (lovebirds, amazons, cockatoos) often die acutely after showing minimal signs of the illness.  The larger psittacines (especially macaws) will become visibly ill for days.  Some birds may recover from the disease but it is usually a rapid fatal infection.  Survivers of the disease can contuinue to be carriers of the virus.  The duration of the disease is 5 days to several weeks.  Sudden deaths in a group of psittacines is suggestive of Pacheco's disease but should be investigated with laboratory work.\r\n\r\nControl of the disease:  There is no cure for Pacheco's disease but birds can be vaccinated against it.  Additional controls should include strict sanitation and good husbandry procedures.  Avoid stressful conditions such as overcrowding.  Quarantine new birds for approximately 1 month with a healthy sentinel bird (such as a cockatiel).  If the sentinel dies and laboratory results confirm Pacheco's disease then do not introduce the new bird to your flock."
+  },
+  {
+    "Select": null,
+    "Index": 28,
+    "Ailment": "Newcastle disease",
+    "Description": "Symptoms:  peracute disease unresponsive to antibiotics, anorexia, depression, yellowish diarrhea, bloody diarrhea, coughing, sneezing, difficulty breathing, uncoordinated muscle movement, incoordinated, hyperexcitable, twisting of the neck, opisthotonus, tremors, nodding, jerking of the head, bilateral paralysis of the limbs\r\n\r\nDescription:  A highly contagious virus disease in birds. It is spread by air, contact and feces.  Incubation period for the disease is 3 to 16 days.  At the onset, the disease shows no pathognomonic signs or lesions and thus it has ample time to spread throughout the flock.  Signs of the disease will vary with age of the bird, species and viral strain.  In resistant birds, anorexia and depression are early signs.  In more susceptible birds, diarrhea, coughing, sneezing and dyspnea may be noted.\r\n\r\nIf Newcastle disease is suspected then appropriate government agencies should be notified. In the United States, the Department of Agriculture, Animal Disease Eradictation Branch should be contacted.  \r\n\r\nControl:  Prevent exposure of your flock to carrier birds or those in the incubative stage of the disease.  Immediately isolate sick birds.  Additional controls should include strict sanitation and good husbandry procedures.  Quarantine and test new birds prior to introduction to your flock.\r\n\r\nDisinfection:  Government regulations dictate clean-up and disinfection.  Orthophenyl phenol is an effective disinfectant.  Infected and exposed birds are killed."
+  },
+  {
+    "Select": null,
+    "Index": 29,
+    "Ailment": "Chlamydiosis (Psittacosis)",
+    "Description": "Symptoms:  sudden death (small birds), feathers ruffled, depression, decreased appetite, greenish or grayish diarrhea, soiled vent, weight loss, ocular discharge, nasal discharge, difficulty breathing, shivering\r\n\r\nDescription:  Chlamydiosis (Psittacosis) is a generalized infection affecting both birds and humans caused by Chlamydia psittaci.  The disease is transmitted by ingesting or inhaling chlamydiae contained in feces, nasal secretions or lacrimal secretions of infected birds.  Chlamydiae can survive for several months in dried feces.  If the infected bird is not stressed, then the disease may remain latent or only show mild symptoms.  Carriers of the disease can be clinically normal.  When affected birds become stressed they will excrete chlamydiae through feces and lacrimal/nasal secretion.  The incubation period of the disease will vary fro 5 to 98 days. \r\n\r\nThere are four different forms of the disease.  The peracute form of the disease will cause sudden death or death within a short period of time without obvious signs.  The acute form of the disease shows all the signs and may result in death within one to two weeks.  The subacute form of the disease will show a variety of clinical signs that may disappear then reappear after a few days.  The chronic form of the disease is characterized by severe pectoral muscle wasting, leg and wing weakness, fluffing of the feathers, and lack of feathering around the eyes from previous bouts of conjunctivitis and blepharitis (inflamation of eyelids).\r\n\r\nTo properly isolate C. psittaci will require laboratory work on a euthanized infected bird.  Culturing of specimens from live birds is unreliable.\r\n\r\nTreatment:  Sick birds should be well isolated and kept uncrowded and warm in freshly cleaned holding cages.  Cages should be kept clean throughout treatment.  For sick parrots, especially those that refuse to eat, suggested treatment is intramuscular injections of oxytetracycline (100 mg/ml) at 1 mg/10-30 g body weight either daily for 5 days or every second day for a total of six to eight injections.  For small psittacines, intramuscular injections of oxytetracycline at 1 mg/20-30 mg body weight is suggested, but injection volumes must be small (e.g., 0.05 ml), taking care to avoid the subpectoral venous sinuses.\r\n\r\nThe following method is an alternative for treating infected birds:\r\n1.)  For 45 days, the only source of water is a Terramycin solution ( 1 tablespoon of Terramycin to 1 gallon of water).  All calcium (cuttle bones) is removed during this treatment since it willbind with the antibiotic and render it useless.\r\n2.)  On days 15, 30 and 45, thoroughly disinfect the treatment area with a 1:100 clorox bleach solution.\r\n3.)  If the species is suceptible to yeast infections, then after the 45 days of Terramycin water treatment, treat the water with a Mycolex-7 solution (1 inch squeezed out ribbon of Mycolex-7 {feminine yeast creme - but not the 1 or 3 day treatment} to 1 gallon of water) for three days.  The stability of the Mycolex-7 solution is short lived and will need to be made fresh every 12 hours."
+  },
+  {
+    "Select": null,
+    "Index": 30,
+    "Ailment": "Trichomoniasis",
+    "Description": "Symptoms:  high mortality among young birds, weight loss, ulcerations in the mouth, esophagus, larynx and pharynx\r\n\r\nDescription:  Trichomoniasis is a protozoa infection of the digestive tract.  For caged birds, this disease appears to only affect canaries, finches and budgerigars.  Adult birds previously infected may be carriers of the disease.  Stress may predispose a bird to the disease.  The protozoa do not survive long outside of the bird.  The disease will typically kill young birds.  In the adult bird, the disease is usually chronic, causing few mortalities.  Lesions created by the disease in the upper digestive tract are suceptible to bacterial infection.\r\n\r\nTreatment:  The disease can be treated with dimetridazole at 2 g/l in the drinking water for 7 days.  Enheptin can also be used at 2 g/l in the drinking water.  Medicated drinking water should not be made available to breeding birds with young for longer than 2 hours per day because of their increased water intake.  Signs of overdose are ataxia, staggering, apparent blindness and death."
+  },
+  {
+    "Select": null,
+    "Index": 31,
+    "Ailment": "Giardiasis",
+    "Description": "Symptoms:  chronic diarrhea, weight loss, occasional death\r\n\r\nDescription:  Giardiasis is caused by a protozoan infection.  Infection occurs through contaminated feces.  The disease is almost exclusively seen in small passerines and psittacines housed under intensive conditions.  \r\n\r\nTreatment:  Dimetridazole 2 g/l in the drinking water for 7 days.  Adequate hygiene, sanitation, diet and non-stressfull environment will help to prevent a reinfection."
+  },
+  {
+    "Select": null,
+    "Index": 32,
+    "Ailment": "Toxoplasmosis",
+    "Description": "Symptoms:  death\r\n\r\nDescription:  This disease is caused by Toxoplasma gondii.  The bird normally dies before any clinical symptoms appear.  Sometimes tremors and torticollis are seen a few days or hours before death.\r\n\r\nTreatment:  There is no known treatment for toxoplasmosis."
+  },
+  {
+    "Select": null,
+    "Index": 33,
+    "Ailment": "Coccidiosis",
+    "Description": "Symptoms:  intestinal inflammation, bloody feces, weight loss\r\n\r\nDescription:  Various species of coccidiae occur in birds.  These protozoan infect the small intestine of the bird.  Coccidiosis seldom produces sudden death but death may occur following heavy infestation for several months.\r\n\r\nTreatment:  Amprolium at 3 ml/l water for 2 weeks or sulfaquinoxaline 0.05% at 6 g/l water for 7 days.  The latter dosage must be increased by 50% for small birds, and a second treatment may be required."
+  },
+  {
+    "Select": null,
+    "Index": 34,
+    "Ailment": "Capillaria contorta (Crop Worm)",
+    "Description": "Symptoms:  listlessness, weight loss, reduced water intake, feather loss, anorexia, anemia, inflamation of the bluccal mucosa, dropping of the head, penguinlike stance, frequent swallowing\r\n\r\nDescription:  Capillaria contorta (Crop Worm) can be found in the mouth, esophogus and crop of psittacines and passerines.  Infection typically occurs through contimated water and feed.  Chronic emaciation is frequently followed by death.\r\n\r\nTreatment:  Levamisole at 20 mg/kg body weight orally or 10 mg/kg body weight subcutaneously."
+  },
+  {
+    "Select": null,
+    "Index": 35,
+    "Ailment": "Dispharynx nasuta (gizzard worm)",
+    "Description": "Symptoms:  droopiness, dullness, feathers ruffled, inhibition of growth, anorexia, death\r\n\r\nDescription:  The Dispharynx nasuta (gizzard worm) nematode attacks the gizzard of the bird sometimes leading to emaciation and death in 2 - 3 weeks.\r\n\r\nTreatment:  Injectable levamisole at 20 mg/kg body weight orally or 10 mg/kg subcutaneously.  If treating small passerines then levamisole can be added to the drinking water at 2 g/gal for 5 days."
+  },
+  {
+    "Select": null,
+    "Index": 36,
+    "Ailment": "Spiroptera incerta",
+    "Description": "Symptoms:  emaciation, diarrhea, mucous in the droppings, death\r\n\r\nDescription:  The Spiroptera incerta nemotod will interfer with the birds passage of food.\r\n\r\nTreatment:  Thiabendazole or levamisole may be able to treat the disease."
+  },
+  {
+    "Select": null,
+    "Index": 37,
+    "Ailment": "Ascardia galli",
+    "Description": "Symptoms:  diarrhea, constipation, lethargy, exhaustion, anemia\r\n\r\nDescription:  Ascardia galli is a nematode occuring in the small intestines of birds.  More often seen in young birds.\r\n\r\nTreatment:  42 days on piperazine at 175 - 400 mg/kg body weight in feed or water.  Levamisole at 20 mg/kg body weight orally or 10 mg/kg subcutaneously can also be used."
+  },
+  {
+    "Select": null,
+    "Index": 38,
+    "Ailment": "Heterakis gallinarum",
+    "Description": "Symptoms:  anorexia, diarrhea, emaciation, stunting, cessation of egg laying\r\n\r\nDescription:  The Heterakis gallinarum nematode is found in the ceca of birds and is normally nonpathogenic.  \r\n\r\nTreatment:  Levamisole at 20 mg/kg body weight orally or Thiabendazole at 25 - 50 mg/kg body weight."
+  },
+  {
+    "Select": null,
+    "Index": 39,
+    "Ailment": "Syngamus trachea",
+    "Description": "Symptoms:  difficulty breathing, coughing, head shaking, emaciation, anemia, \r\n\r\nDescription:  The Syngamus trachea nematode is found in the trachea or bronchi of birds.  This disease has its worst affect on young birds.  The worm can cause a partial obstruction of the trachea, resulting in the bird struggling to breath.  Death can result from suffocation.\r\n\r\nTreatment:  Thiabendazole at 25 - 50 mg/kg body weight orally."
+  },
+  {
+    "Select": null,
+    "Index": 40,
+    "Ailment": "Cestodes (tapeworm)",
+    "Description": "Symptoms:  diarrhea, death\r\n\r\nDescription:  The Cestodes (tapeworm) parasite can be found in the intestine of birds.  Not all tapeworms are pathogenic.  A significant number can exist in a bird's intestine and not cause any ill effects.\r\n\r\nTreatment:  For small passerines and psittacines, niclosamide at 500 mg/kg body weight.  For parrots, praziquantel administered orally or dichlorophen at 600 mg/kg body weight."
+  },
+  {
+    "Select": null,
+    "Index": 41,
+    "Ailment": "Gigantobilharzia spp.",
+    "Description": "Symptoms:  weight loss, blood-flecked diarrhea, death\r\n\r\nDescription:  The Gigantobilharzia parasite lives in the blood vessels of the bird.\r\n\r\nTreatment:  There is no cure for this infection."
+  },
+  {
+    "Select": null,
+    "Index": 42,
+    "Ailment": "Bone Fractures",
+    "Description": "Symptoms:  mobility hampered\r\n\r\nDescription:  A bird suffering from a fractured leg will typically have its leg pulled up into its body.  They will obviously have difficulty perching or moving about.  A bird suffering from a wing fracture will display a drooping wing, stay at the bottom of the cage, and be unsuccessful when attempting to fly.\r\n\r\nTreatment:  A fractured wing can typically be treated by binding to the body and a leg fracture can be properly treated with an appropriate splint.  For proper treatment, an individual experienced in avian first aid should be sought.  Antibiotics may be required if the skin is broken.  Following treatment of the fracture, place perches and food near the bottom of the cage.  Fractures of small birds will typically heal in 2 - 3 weeks. "
+  },
+  {
+    "Select": null,
+    "Index": 43,
+    "Ailment": "Bordetella avium (Lock Beak)",
+    "Description": "Symptoms:  beak locked shut, lethargy, eyes protruding, head swollen, dry skin, weight loss, death\r\n\r\nDescription:  The Bordetella avium bacteria has been isolated from various species of caged birds but appears to only show symptoms in young cockatiels.  Cockatiel parents carrying the bacteria will pass it to their young during feeding.  The bacteria in the young will attack the lining of the respiratory system. During this attack, the bacteria will produce toxins which are believed to damage mandible muscles and thus create the locked beak condition.  Death soon follows.\r\n\r\nTreatment:  There is no treatment for the young who have contracted the disease.  Some aviaries have reported success in erradicating the carrier condition in their flock with the following treatment.\r\n1.) For the first 10 days, the only drinking water source is Tylan 50 (Tylosin injectable) solution (8 cc of Tylan 50 mixed to one gallon of water)\r\n2.) Also during the first 10 days of treatment a Garcin Pig Pump (Gentamicin Sulfate Veterinary) solution ( 1 cc Garcin to 1 pint of water) was used as an airborne treatment.  Either spray the bird in the face twice daily so that they breath in the vapor through the nasal openings or enclose the area and use a vaporizer for at least 20 minutes three times a day.\r\n3.) After the ten day treatment is complete, mix a 1 inch squeezed out ribbon of Mycolex-7 (femanine yeast creme - but not the 1 or 3 day treatment) to 1 gallon of water.  A blender should be used to obtain the mixture.  The stability of this mixture is short and needs to be made fresh every 12 hours.  This mixture is the only drinking water source for the next three days.  The purpose of this mixture is to kill any yeast infections that may develop during the antibiotic treatment.\r\n4.)  Chlamydiosis (Psittacosis) typically accompanies B. avium.  If Chlamydiosis is suspected then following the treatment of step 3, treat the birds for Chlamydiosis."
+  },
+  {
+    "Select": null,
+    "Index": 44,
+    "Ailment": "Bleeding from injury",
+    "Description": "Symptoms:  blood apparent on bird or spattering of blood in area surrounding bird or on perch\r\n\r\nDescription:  The bird's body does not contain much blood and serious bleeding could be fatal in a short period of time.  They do have a good clotting ability and with most minor bleedings (a couple of drops of blood) no action is required.  If the bleeding is serious, then you must get rapid control of the bird to properly treat as described below.  If the bird moves around frantically, it will most likely loose more blood.\r\n\r\nTreatment:\r\nIf bleeding is occuring from a nail:\r\n- Minimize the bird's movement.\r\n- Apply styptic powder (or gauze dipped in ferric chloride) to the nail and apply pressure for 30 seconds.\r\n- If no clotting agent is available then apply digital pressure to the end of the nail for approximately 1 minute.\r\n\r\nIf bleeding is occuring from the beak:\r\n- Minimize the birds movement \r\n- Apply styptic powder (or gauze dipped in ferric chloride) to the nail and apply pressure for 30 seconds.  Do not allow the bird to ingest the clotting agent.\r\n- If no clotting agent is available then apply digital pressure to the site of bleeding for approximately 1 minute.\r\n\r\nIf bleeding is occuring from a quill:\r\n- Minimize the birds movement \r\n- Grasp the base of the quill with tweezer and remove it by quickly pulling in the direction of its growth.\r\n\r\nIf bleeding is occuring from the skin:\r\n- Minimize the birds movement\r\n- Carefully pluck feathers from the area of injury\r\n- Clean wound with warm water or 1% hydrogen peroxide\r\n- Apply antibiotic powder\r\n- If stitches are required to close the wound, see you veterinarian \r\n- Apply digital pressure to the site of bleeding for approximately 1 minute.\r\n\r\n"
+  },
+  {
+    "Select": null,
+    "Index": 46,
+    "Ailment": "Aspergillosis",
+    "Description": "Symptoms:  difficulty breathing, anorexia, emaciation, diarrhea, uncoordinated muscle movement, frequent neck stretching\r\n\r\nDescription:  This disease is a fungus that infects the respiratory tract of birds and on occasion the peritoneum and abdominal organs.  Most suceptible are debilitated, weak and overcrowded birds.  Symptoms of the disease are initially confined to the respiratory system with the bird displaying gasping, labored and rapid breathing.  As the disease progresses diarrhea, ataxia (inability to coordinate voluntary muscle movement) and other symptoms develop.  Typically fatal to the young bird in a couple of days.  In the adult bird, the disease can progress for weeks.\r\n\r\nTreatment:  Aspergillosis may be treated with fungicides (amphotericin B or possibly miconazale) in combination with amphenicol to kill secondary bacterial infection and nystatin to combat secondary fungal infection.  In addition, if the bird is exhibiting diarrhea and vomiting, it should be given 5% dextrose, four doses daily at the rate of 4% body weight to maintain hydration. "
+  },
+  {
+    "Select": null,
+    "Index": 47,
+    "Ailment": "Beak Fractures",
+    "Description": "Symptoms:  beak broke, beak split or beak cracked, difficulty eating\r\n\r\nDescription:  A beak fracture could lead to death if the bird is unable to eat.\r\n\r\nTreatment:  The bird should be taken to the veterinarian.  They will most likely anaethetise the bird, drill a hole on each side of the fracture, and compress the two sections together with nylon or wire.\r\nIf the two ends of the break are close together, superglue can be used to correct the fracture.  The difficulty in this approach is holding the fractured ends together while the glue dries and preventing the bird from inhaling the fumes of the glue which are toxic and could be fatal."
+  },
+  {
+    "Select": null,
+    "Index": 48,
+    "Ailment": "Eye Disorder",
+    "Description": "Symptoms:  eye infection\r\n\r\nTreatment:  To treat an infection that is localized in the bird's eye, apply an ointment of Yellow Oxide of Mercury (ophthalmic style) in a 2% strength.  "
+  },
+  {
+    "Select": null,
+    "Index": 49,
+    "Ailment": "Colds",
+    "Description": "Symptoms:  nasal discharge, sneezing, listlessness, difficulty breathing, lack of appetite, eyes watery, feathers ruffled\r\n\r\nDescription:  Birds are suceptible to an avian cold virus.  If not treated the condition could develop into another condition, especially pneumonia.\r\n\r\nTreatment:  Isolate the bird from the flock and place in a warm cage with temperature at 80 to 85 degrees F.  Apply inhalant to keep nasal passages clear.  Monitor that the bird is continuing to eat.  Aureomycin will sometimes help but is not always effective."
+  },
+  {
+    "Select": null,
+    "Index": 50,
+    "Ailment": "Swollen Oil Gland",
+    "Description": "Symptoms:  inflammation of oil gland\r\n\r\nDescription:  A bird's oil gland is located at the base of the tail on the upper side.  Its main function is to provide the bird with oil for preening their feathers.  The gland opening can become clogged resulting in inflammation from a build up of oil.\r\n\r\nTreatment:  Apply pressure gently with a toothpick until the obstruction is cleared (oil expelling from the gland).  If there is an open sore, bleeding or oil does not squeeze easily from the gland then a malignant tumor may exist and a veterinarian should be consulted.  "
+  }
+]
